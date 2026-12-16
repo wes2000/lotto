@@ -2677,6 +2677,46 @@
       }
     }
   },
+  "2707": {
+    "firstSeen": "2026-12-16T04:07:13.233Z",
+    "totalTicketsAtLaunch": 9066375,
+    "totalPrizeValueAtLaunch": 11869834,
+    "tiers": {
+      "2": {
+        "originalCount": 1112159
+      },
+      "3": {
+        "originalCount": 652288
+      },
+      "6": {
+        "originalCount": 205347
+      },
+      "10": {
+        "originalCount": 217475
+      },
+      "20": {
+        "originalCount": 60631
+      },
+      "40": {
+        "originalCount": 14564
+      },
+      "60": {
+        "originalCount": 7669
+      },
+      "100": {
+        "originalCount": 9629
+      },
+      "300": {
+        "originalCount": 2812
+      },
+      "1000": {
+        "originalCount": 40
+      },
+      "30000": {
+        "originalCount": 6
+      }
+    }
+  },
   "2710": {
     "firstSeen": "2026-03-31T03:42:48.439Z",
     "totalTicketsAtLaunch": 19582500,
@@ -2923,6 +2963,43 @@
         "originalCount": 50
       },
       "100000": {
+        "originalCount": 5
+      }
+    }
+  },
+  "2718": {
+    "firstSeen": "2026-12-16T04:07:13.268Z",
+    "totalTicketsAtLaunch": 8161700,
+    "totalPrizeValueAtLaunch": 57194620,
+    "tiers": {
+      "10": {
+        "originalCount": 761826
+      },
+      "20": {
+        "originalCount": 543855
+      },
+      "30": {
+        "originalCount": 326467
+      },
+      "50": {
+        "originalCount": 489777
+      },
+      "100": {
+        "originalCount": 22526
+      },
+      "300": {
+        "originalCount": 971
+      },
+      "500": {
+        "originalCount": 901
+      },
+      "1000": {
+        "originalCount": 72
+      },
+      "10000": {
+        "originalCount": 10
+      },
+      "250000": {
         "originalCount": 5
       }
     }
@@ -4706,6 +4783,37 @@
       },
       "100000": {
         "originalCount": 4
+      }
+    }
+  },
+  "2791": {
+    "firstSeen": "2026-12-16T04:07:13.307Z",
+    "totalTicketsAtLaunch": 5021250,
+    "totalPrizeValueAtLaunch": 17098915,
+    "tiers": {
+      "5": {
+        "originalCount": 495181
+      },
+      "10": {
+        "originalCount": 442030
+      },
+      "15": {
+        "originalCount": 160708
+      },
+      "20": {
+        "originalCount": 107092
+      },
+      "25": {
+        "originalCount": 23014
+      },
+      "50": {
+        "originalCount": 35570
+      },
+      "100": {
+        "originalCount": 6684
+      },
+      "500": {
+        "originalCount": 5256
       }
     }
   }
