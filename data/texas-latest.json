@@ -1,8 +1,8 @@
 {
   "state": "texas",
-  "fetched_at": "2026-12-21T12:36:51.482Z",
-  "csv_date": "12/20/2026",
-  "csv_last_modified": "Mon, 21 Dec 2026 11:18:42 GMT",
+  "fetched_at": "2026-12-22T17:55:42.786Z",
+  "csv_date": "12/21/2026",
+  "csv_last_modified": "Tue, 22 Dec 2026 11:29:43 GMT",
   "games": [
     {
       "id": "2430",
@@ -10,11 +10,11 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 20201100,
       "totalPrizeValueAtLaunch": 68685345,
-      "ticketsRemaining": 6989581,
-      "ticketsRemainingFraction": 0.34600001980090195,
-      "prizesRemainingValue": 23431830,
-      "buyAllCost": 34947905,
-      "buyAllProfit": -11516075,
+      "ticketsRemaining": 6969379,
+      "ticketsRemainingFraction": 0.3449999752488726,
+      "prizesRemainingValue": 23389840,
+      "buyAllCost": 34846895,
+      "buyAllProfit": -11457055,
       "richnessRatio": 0.99,
       "tiers": [
         {
@@ -32,44 +32,44 @@
         {
           "prize": 500,
           "originalCount": 2537,
-          "remaining": 843,
+          "remaining": 842,
           "richnessRatio": 0.96
         },
         {
           "prize": 100,
           "originalCount": 66501,
-          "remaining": 22040,
+          "remaining": 21999,
           "richnessRatio": 0.96
         },
         {
           "prize": 50,
           "originalCount": 336757,
-          "remaining": 112380,
-          "richnessRatio": 0.96
+          "remaining": 112179,
+          "richnessRatio": 0.97
         },
         {
           "prize": 20,
           "originalCount": 403915,
-          "remaining": 135576,
+          "remaining": 135304,
           "richnessRatio": 0.97
         },
         {
           "prize": 15,
           "originalCount": 807963,
-          "remaining": 272780,
+          "remaining": 272240,
           "richnessRatio": 0.98
         },
         {
           "prize": 10,
           "originalCount": 1346695,
-          "remaining": 459519,
+          "remaining": 458675,
           "richnessRatio": 0.99
         },
         {
           "prize": 5,
           "originalCount": 1750840,
-          "remaining": 626784,
-          "richnessRatio": 1.03
+          "remaining": 625712,
+          "richnessRatio": 1.04
         }
       ]
     },
@@ -81,9 +81,9 @@
       "totalPrizeValueAtLaunch": 735331950,
       "ticketsRemaining": 8114656,
       "ticketsRemainingFraction": 0.8840000108938691,
-      "prizesRemainingValue": 654880750,
+      "prizesRemainingValue": 654300700,
       "buyAllCost": 811465600,
-      "buyAllProfit": -156584850,
+      "buyAllProfit": -157164900,
       "richnessRatio": 1.01,
       "tiers": [
         {
@@ -107,31 +107,31 @@
         {
           "prize": 1000,
           "originalCount": 25787,
-          "remaining": 23009,
+          "remaining": 22953,
           "richnessRatio": 1.01
         },
         {
           "prize": 500,
           "originalCount": 459042,
-          "remaining": 405153,
+          "remaining": 404785,
           "richnessRatio": 1
         },
         {
           "prize": 300,
           "originalCount": 458979,
-          "remaining": 405641,
+          "remaining": 405256,
           "richnessRatio": 1
         },
         {
           "prize": 200,
           "originalCount": 917874,
-          "remaining": 811806,
+          "remaining": 811113,
           "richnessRatio": 1
         },
         {
           "prize": 150,
           "originalCount": 764703,
-          "remaining": 676945,
+          "remaining": 676372,
           "richnessRatio": 1
         }
       ]
@@ -142,11 +142,11 @@
       "ticketPrice": 100,
       "totalTicketsPrinted": 6027705,
       "totalPrizeValueAtLaunch": 482071600,
-      "ticketsRemaining": 2712467,
-      "ticketsRemainingFraction": 0.44999995852484487,
-      "prizesRemainingValue": 218816100,
-      "buyAllCost": 271246700,
-      "buyAllProfit": -52430600,
+      "ticketsRemaining": 2706440,
+      "ticketsRemainingFraction": 0.4490000754847823,
+      "prizesRemainingValue": 218292600,
+      "buyAllCost": 270644000,
+      "buyAllProfit": -52351400,
       "richnessRatio": 1.01,
       "tiers": [
         {
@@ -164,43 +164,43 @@
         {
           "prize": 10000,
           "originalCount": 162,
-          "remaining": 85,
-          "richnessRatio": 1.17
+          "remaining": 83,
+          "richnessRatio": 1.14
         },
         {
           "prize": 5000,
           "originalCount": 2314,
-          "remaining": 1049,
-          "richnessRatio": 1.01
+          "remaining": 1044,
+          "richnessRatio": 1
         },
         {
           "prize": 1000,
           "originalCount": 54123,
-          "remaining": 25017,
-          "richnessRatio": 1.03
+          "remaining": 24906,
+          "richnessRatio": 1.02
         },
         {
           "prize": 500,
           "originalCount": 301489,
-          "remaining": 134506,
+          "remaining": 134219,
           "richnessRatio": 0.99
         },
         {
           "prize": 300,
           "originalCount": 100437,
-          "remaining": 45028,
+          "remaining": 44928,
           "richnessRatio": 1
         },
         {
           "prize": 200,
           "originalCount": 602484,
-          "remaining": 271444,
+          "remaining": 270867,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 803862,
-          "remaining": 362539,
+          "remaining": 361753,
           "richnessRatio": 1
         }
       ]
@@ -211,11 +211,11 @@
       "ticketPrice": 50,
       "totalTicketsPrinted": 4531160,
       "totalPrizeValueAtLaunch": 176868700,
-      "ticketsRemaining": 2156832,
-      "ticketsRemainingFraction": 0.47599996468895384,
-      "prizesRemainingValue": 84125250,
-      "buyAllCost": 107841600,
-      "buyAllProfit": -23716350,
+      "ticketsRemaining": 2152301,
+      "ticketsRemainingFraction": 0.475,
+      "prizesRemainingValue": 83882975,
+      "buyAllCost": 107615050,
+      "buyAllProfit": -23732075,
       "richnessRatio": 1,
       "tiers": [
         {
@@ -233,37 +233,37 @@
         {
           "prize": 2000,
           "originalCount": 228,
-          "remaining": 111,
-          "richnessRatio": 1.02
+          "remaining": 107,
+          "richnessRatio": 0.99
         },
         {
           "prize": 500,
           "originalCount": 72448,
-          "remaining": 34321,
-          "richnessRatio": 1
+          "remaining": 34222,
+          "richnessRatio": 0.99
         },
         {
           "prize": 250,
           "originalCount": 113303,
-          "remaining": 53519,
+          "remaining": 53366,
           "richnessRatio": 0.99
         },
         {
           "prize": 150,
           "originalCount": 169941,
-          "remaining": 80462,
+          "remaining": 80236,
           "richnessRatio": 0.99
         },
         {
           "prize": 100,
           "originalCount": 566617,
-          "remaining": 270187,
+          "remaining": 269384,
           "richnessRatio": 1
         },
         {
           "prize": 75,
           "originalCount": 339468,
-          "remaining": 162000,
+          "remaining": 161569,
           "richnessRatio": 1
         }
       ]
@@ -274,11 +274,11 @@
       "ticketPrice": 20,
       "totalTicketsPrinted": 8186150,
       "totalPrizeValueAtLaunch": 122525600,
-      "ticketsRemaining": 4747967,
-      "ticketsRemainingFraction": 0.58,
-      "prizesRemainingValue": 70651510,
-      "buyAllCost": 94959340,
-      "buyAllProfit": -24307830,
+      "ticketsRemaining": 4739781,
+      "ticketsRemainingFraction": 0.579000018323632,
+      "prizesRemainingValue": 70489890,
+      "buyAllCost": 94795620,
+      "buyAllProfit": -24305730,
       "richnessRatio": 0.99,
       "tiers": [
         {
@@ -291,7 +291,7 @@
           "prize": 100000,
           "originalCount": 5,
           "remaining": 3,
-          "richnessRatio": 1.03
+          "richnessRatio": 1.04
         },
         {
           "prize": 10000,
@@ -308,37 +308,37 @@
         {
           "prize": 500,
           "originalCount": 8256,
-          "remaining": 4778,
+          "remaining": 4767,
           "richnessRatio": 1
         },
         {
           "prize": 200,
           "originalCount": 102652,
-          "remaining": 59297,
+          "remaining": 59152,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 327446,
-          "remaining": 189060,
-          "richnessRatio": 1
+          "remaining": 188618,
+          "richnessRatio": 0.99
         },
         {
           "prize": 50,
           "originalCount": 523815,
-          "remaining": 302308,
-          "richnessRatio": 1
+          "remaining": 301540,
+          "richnessRatio": 0.99
         },
         {
           "prize": 30,
           "originalCount": 458485,
-          "remaining": 266201,
+          "remaining": 265605,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 982465,
-          "remaining": 571884,
+          "remaining": 570552,
           "richnessRatio": 1
         }
       ]
@@ -349,60 +349,60 @@
       "ticketPrice": 50,
       "totalTicketsPrinted": 6039620,
       "totalPrizeValueAtLaunch": 235482950,
-      "ticketsRemaining": 1600499,
-      "ticketsRemainingFraction": 0.2649999503280008,
-      "prizesRemainingValue": 61904400,
-      "buyAllCost": 80024950,
-      "buyAllProfit": -18120550,
+      "ticketsRemaining": 1594460,
+      "ticketsRemainingFraction": 0.26400005298346585,
+      "prizesRemainingValue": 61762300,
+      "buyAllCost": 79723000,
+      "buyAllProfit": -17960700,
       "richnessRatio": 0.99,
       "tiers": [
         {
           "prize": 5000000,
           "originalCount": 4,
           "remaining": 1,
-          "richnessRatio": 0.94
+          "richnessRatio": 0.95
         },
         {
           "prize": 10000,
           "originalCount": 112,
           "remaining": 28,
-          "richnessRatio": 0.94
+          "richnessRatio": 0.95
         },
         {
           "prize": 1000,
           "originalCount": 5691,
-          "remaining": 1584,
+          "remaining": 1573,
           "richnessRatio": 1.05
         },
         {
           "prize": 500,
           "originalCount": 103290,
-          "remaining": 27131,
+          "remaining": 27054,
           "richnessRatio": 0.99
         },
         {
           "prize": 200,
           "originalCount": 181127,
-          "remaining": 47498,
+          "remaining": 47385,
           "richnessRatio": 0.99
         },
         {
           "prize": 150,
           "originalCount": 301981,
-          "remaining": 79855,
+          "remaining": 79697,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 453117,
-          "remaining": 119563,
+          "remaining": 119275,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 603854,
-          "remaining": 160815,
-          "richnessRatio": 1
+          "remaining": 160465,
+          "richnessRatio": 1.01
         }
       ]
     },
@@ -412,11 +412,11 @@
       "ticketPrice": 100,
       "totalTicketsPrinted": 5610750,
       "totalPrizeValueAtLaunch": 448634200,
-      "ticketsRemaining": 3231792,
-      "ticketsRemainingFraction": 0.576,
-      "prizesRemainingValue": 256796250,
-      "buyAllCost": 323179200,
-      "buyAllProfit": -66382950,
+      "ticketsRemaining": 3226181,
+      "ticketsRemainingFraction": 0.574999955442677,
+      "prizesRemainingValue": 256342050,
+      "buyAllCost": 322618100,
+      "buyAllProfit": -66276050,
       "richnessRatio": 0.99,
       "tiers": [
         {
@@ -429,42 +429,42 @@
           "prize": 50000,
           "originalCount": 21,
           "remaining": 13,
-          "richnessRatio": 1.07
+          "richnessRatio": 1.08
         },
         {
           "prize": 2500,
           "originalCount": 2825,
-          "remaining": 1658,
+          "remaining": 1652,
           "richnessRatio": 1.02
         },
         {
           "prize": 1000,
           "originalCount": 37116,
-          "remaining": 21827,
+          "remaining": 21747,
           "richnessRatio": 1.02
         },
         {
           "prize": 500,
           "originalCount": 374050,
-          "remaining": 213963,
+          "remaining": 213600,
           "richnessRatio": 0.99
         },
         {
           "prize": 300,
           "originalCount": 187035,
-          "remaining": 107135,
+          "remaining": 106960,
           "richnessRatio": 0.99
         },
         {
           "prize": 200,
           "originalCount": 280463,
-          "remaining": 162022,
+          "remaining": 161759,
           "richnessRatio": 1
         },
         {
           "prize": 150,
           "originalCount": 561184,
-          "remaining": 324319,
+          "remaining": 323835,
           "richnessRatio": 1
         }
       ]
@@ -475,12 +475,12 @@
       "ticketPrice": 3,
       "totalTicketsPrinted": 32682825,
       "totalPrizeValueAtLaunch": 64702947,
-      "ticketsRemaining": 5033155,
-      "ticketsRemainingFraction": 0.15399999847014448,
-      "prizesRemainingValue": 9314304,
-      "buyAllCost": 15099465,
-      "buyAllProfit": -5785161,
-      "richnessRatio": 0.93,
+      "ticketsRemaining": 5000472,
+      "ticketsRemainingFraction": 0.15299999311565018,
+      "prizesRemainingValue": 9276189,
+      "buyAllCost": 15001416,
+      "buyAllProfit": -5725227,
+      "richnessRatio": 0.94,
       "tiers": [
         {
           "prize": 50000,
@@ -492,78 +492,78 @@
           "prize": 3000,
           "originalCount": 232,
           "remaining": 39,
-          "richnessRatio": 1.09
+          "richnessRatio": 1.1
         },
         {
           "prize": 250,
           "originalCount": 4891,
-          "remaining": 841,
+          "remaining": 839,
           "richnessRatio": 1.12
         },
         {
           "prize": 80,
           "originalCount": 15227,
-          "remaining": 1866,
+          "remaining": 1854,
           "richnessRatio": 0.8
         },
         {
           "prize": 50,
           "originalCount": 32723,
-          "remaining": 4624,
+          "remaining": 4605,
           "richnessRatio": 0.92
         },
         {
           "prize": 33,
           "originalCount": 104571,
-          "remaining": 12788,
+          "remaining": 12717,
           "richnessRatio": 0.79
         },
         {
           "prize": 30,
           "originalCount": 217898,
-          "remaining": 32531,
+          "remaining": 32391,
           "richnessRatio": 0.97
         },
         {
           "prize": 20,
           "originalCount": 217776,
-          "remaining": 30045,
+          "remaining": 29927,
           "richnessRatio": 0.9
         },
         {
           "prize": 18,
           "originalCount": 326855,
-          "remaining": 41561,
+          "remaining": 41349,
           "richnessRatio": 0.83
         },
         {
           "prize": 15,
           "originalCount": 653747,
-          "remaining": 84642,
+          "remaining": 84251,
           "richnessRatio": 0.84
         },
         {
           "prize": 10,
           "originalCount": 653697,
-          "remaining": 94449,
+          "remaining": 94093,
           "richnessRatio": 0.94
         },
         {
           "prize": 8,
           "originalCount": 871780,
-          "remaining": 120807,
+          "remaining": 120273,
           "richnessRatio": 0.9
         },
         {
           "prize": 5,
           "originalCount": 1307019,
-          "remaining": 204046,
-          "richnessRatio": 1.01
+          "remaining": 203273,
+          "richnessRatio": 1.02
         },
         {
           "prize": 3,
           "originalCount": 3050228,
-          "remaining": 519612,
+          "remaining": 517804,
           "richnessRatio": 1.11
         }
       ]
@@ -576,10 +576,10 @@
       "totalPrizeValueAtLaunch": 57398070,
       "ticketsRemaining": 434566,
       "ticketsRemainingFraction": 0.053000054882399214,
-      "prizesRemainingValue": 2911140,
+      "prizesRemainingValue": 2903470,
       "buyAllCost": 4345660,
-      "buyAllProfit": -1434520,
-      "richnessRatio": 0.96,
+      "buyAllProfit": -1442190,
+      "richnessRatio": 0.95,
       "tiers": [
         {
           "prize": 250000,
@@ -602,50 +602,50 @@
         {
           "prize": 500,
           "originalCount": 4528,
-          "remaining": 162,
-          "richnessRatio": 0.68
+          "remaining": 161,
+          "richnessRatio": 0.67
         },
         {
           "prize": 200,
           "originalCount": 9264,
-          "remaining": 342,
-          "richnessRatio": 0.7
+          "remaining": 341,
+          "richnessRatio": 0.69
         },
         {
           "prize": 100,
           "originalCount": 54903,
-          "remaining": 2123,
+          "remaining": 2119,
           "richnessRatio": 0.73
         },
         {
           "prize": 50,
           "originalCount": 167391,
-          "remaining": 6314,
+          "remaining": 6291,
           "richnessRatio": 0.71
         },
         {
           "prize": 40,
           "originalCount": 95659,
-          "remaining": 4522,
+          "remaining": 4511,
           "richnessRatio": 0.89
         },
         {
           "prize": 30,
           "originalCount": 191325,
-          "remaining": 10498,
-          "richnessRatio": 1.04
+          "remaining": 10474,
+          "richnessRatio": 1.03
         },
         {
           "prize": 20,
           "originalCount": 628592,
-          "remaining": 32174,
-          "richnessRatio": 0.97
+          "remaining": 32075,
+          "richnessRatio": 0.96
         },
         {
           "prize": 10,
           "originalCount": 1393947,
-          "remaining": 78044,
-          "richnessRatio": 1.06
+          "remaining": 77816,
+          "richnessRatio": 1.05
         }
       ]
     },
@@ -655,89 +655,89 @@
       "ticketPrice": 2,
       "totalTicketsPrinted": 18121000,
       "totalPrizeValueAtLaunch": 23603263,
-      "ticketsRemaining": 5762478,
-      "ticketsRemainingFraction": 0.318,
-      "prizesRemainingValue": 7299056,
-      "buyAllCost": 11524956,
-      "buyAllProfit": -4225900,
+      "ticketsRemaining": 5744357,
+      "ticketsRemainingFraction": 0.317,
+      "prizesRemainingValue": 7242064,
+      "buyAllCost": 11488714,
+      "buyAllProfit": -4246650,
       "richnessRatio": 0.97,
       "tiers": [
         {
           "prize": 30000,
           "originalCount": 10,
-          "remaining": 3,
-          "richnessRatio": 0.94
+          "remaining": 2,
+          "richnessRatio": 0.63
         },
         {
           "prize": 1000,
           "originalCount": 30,
           "remaining": 7,
-          "richnessRatio": 0.73
+          "richnessRatio": 0.74
         },
         {
           "prize": 500,
           "originalCount": 913,
-          "remaining": 265,
+          "remaining": 264,
           "richnessRatio": 0.91
         },
         {
           "prize": 100,
           "originalCount": 3625,
-          "remaining": 1089,
+          "remaining": 1079,
           "richnessRatio": 0.94
         },
         {
           "prize": 50,
           "originalCount": 14326,
-          "remaining": 4431,
+          "remaining": 4416,
           "richnessRatio": 0.97
         },
         {
           "prize": 30,
           "originalCount": 22706,
-          "remaining": 6757,
+          "remaining": 6735,
           "richnessRatio": 0.94
         },
         {
           "prize": 20,
           "originalCount": 144968,
-          "remaining": 43706,
+          "remaining": 43530,
           "richnessRatio": 0.95
         },
         {
           "prize": 15,
           "originalCount": 181147,
-          "remaining": 52300,
+          "remaining": 52070,
           "richnessRatio": 0.91
         },
         {
           "prize": 10,
           "originalCount": 289962,
-          "remaining": 89490,
+          "remaining": 89176,
           "richnessRatio": 0.97
         },
         {
           "prize": 6,
           "originalCount": 434904,
-          "remaining": 136110,
+          "remaining": 135620,
           "richnessRatio": 0.98
         },
         {
           "prize": 5,
           "originalCount": 870000,
-          "remaining": 267953,
+          "remaining": 266952,
           "richnessRatio": 0.97
         },
         {
           "prize": 3,
           "originalCount": 652246,
-          "remaining": 213971,
+          "remaining": 213276,
           "richnessRatio": 1.03
         },
         {
           "prize": 2,
           "originalCount": 1812218,
-          "remaining": 592269,
+          "remaining": 590298,
           "richnessRatio": 1.03
         }
       ]
@@ -748,29 +748,29 @@
       "ticketPrice": 10,
       "totalTicketsPrinted": 10202400,
       "totalPrizeValueAtLaunch": 71401650,
-      "ticketsRemaining": 5794963,
-      "ticketsRemainingFraction": 0.5679999803967694,
-      "prizesRemainingValue": 40493100,
-      "buyAllCost": 57949630,
-      "buyAllProfit": -17456530,
+      "ticketsRemaining": 5774558,
+      "ticketsRemainingFraction": 0.5659999607935388,
+      "prizesRemainingValue": 40365300,
+      "buyAllCost": 57745580,
+      "buyAllProfit": -17380280,
       "richnessRatio": 1,
       "tiers": [
         {
           "prize": 500,
           "originalCount": 10176,
-          "remaining": 5733,
+          "remaining": 5720,
           "richnessRatio": 0.99
         },
         {
           "prize": 100,
           "originalCount": 254956,
-          "remaining": 144204,
+          "remaining": 143738,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 816361,
-          "remaining": 464124,
+          "remaining": 462630,
           "richnessRatio": 1
         }
       ]
@@ -781,12 +781,12 @@
       "ticketPrice": 20,
       "totalTicketsPrinted": 24210225,
       "totalPrizeValueAtLaunch": 363571530,
-      "ticketsRemaining": 919989,
-      "ticketsRemainingFraction": 0.03800001858718785,
-      "prizesRemainingValue": 13399940,
-      "buyAllCost": 18399780,
-      "buyAllProfit": -4999840,
-      "richnessRatio": 0.97,
+      "ticketsRemaining": 895778,
+      "ticketsRemainingFraction": 0.03699998657591989,
+      "prizesRemainingValue": 13276980,
+      "buyAllCost": 17915560,
+      "buyAllProfit": -4638580,
+      "richnessRatio": 0.99,
       "tiers": [
         {
           "prize": 1000000,
@@ -797,74 +797,74 @@
         {
           "prize": 20000,
           "originalCount": 40,
-          "remaining": 8,
-          "richnessRatio": 5.26
+          "remaining": 7,
+          "richnessRatio": 4.73
         },
         {
           "prize": 5000,
           "originalCount": 328,
           "remaining": 15,
-          "richnessRatio": 1.2
+          "richnessRatio": 1.24
         },
         {
           "prize": 1000,
           "originalCount": 2415,
-          "remaining": 139,
+          "remaining": 135,
           "richnessRatio": 1.51
         },
         {
           "prize": 500,
           "originalCount": 11290,
-          "remaining": 406,
-          "richnessRatio": 0.95
+          "remaining": 402,
+          "richnessRatio": 0.96
         },
         {
           "prize": 250,
           "originalCount": 63014,
-          "remaining": 2188,
-          "richnessRatio": 0.91
+          "remaining": 2173,
+          "richnessRatio": 0.93
         },
         {
           "prize": 200,
           "originalCount": 174386,
-          "remaining": 6656,
-          "richnessRatio": 1
+          "remaining": 6598,
+          "richnessRatio": 1.02
         },
         {
           "prize": 150,
           "originalCount": 193706,
-          "remaining": 7147,
-          "richnessRatio": 0.97
+          "remaining": 7095,
+          "richnessRatio": 0.99
         },
         {
           "prize": 100,
           "originalCount": 866645,
-          "remaining": 33185,
-          "richnessRatio": 1.01
+          "remaining": 32927,
+          "richnessRatio": 1.03
         },
         {
           "prize": 50,
           "originalCount": 968409,
-          "remaining": 33604,
-          "richnessRatio": 0.91
+          "remaining": 33344,
+          "richnessRatio": 0.93
         },
         {
           "prize": 40,
           "originalCount": 484034,
-          "remaining": 17218,
-          "richnessRatio": 0.94
+          "remaining": 17079,
+          "richnessRatio": 0.95
         },
         {
           "prize": 30,
           "originalCount": 1695038,
-          "remaining": 63383,
-          "richnessRatio": 0.98
+          "remaining": 62954,
+          "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 2904374,
-          "remaining": 114189,
-          "richnessRatio": 1.03
+          "remaining": 113360,
+          "richnessRatio": 1.05
         }
       ]
     },
@@ -874,89 +874,89 @@
       "ticketPrice": 50,
       "totalTicketsPrinted": 8031760,
       "totalPrizeValueAtLaunch": 313419025,
-      "ticketsRemaining": 971843,
-      "ticketsRemainingFraction": 0.12100000498022849,
-      "prizesRemainingValue": 39634700,
-      "buyAllCost": 48592150,
-      "buyAllProfit": -8957450,
-      "richnessRatio": 1.05,
+      "ticketsRemaining": 963811,
+      "ticketsRemainingFraction": 0.11999997509885754,
+      "prizesRemainingValue": 39282275,
+      "buyAllCost": 48190550,
+      "buyAllProfit": -8908275,
+      "richnessRatio": 1.04,
       "tiers": [
         {
           "prize": 3000000,
           "originalCount": 4,
           "remaining": 1,
-          "richnessRatio": 2.07
+          "richnessRatio": 2.08
         },
         {
           "prize": 25000,
           "originalCount": 20,
           "remaining": 5,
-          "richnessRatio": 2.07
+          "richnessRatio": 2.08
         },
         {
           "prize": 10000,
           "originalCount": 67,
           "remaining": 18,
-          "richnessRatio": 2.22
+          "richnessRatio": 2.24
         },
         {
           "prize": 5000,
           "originalCount": 472,
-          "remaining": 69,
-          "richnessRatio": 1.21
+          "remaining": 67,
+          "richnessRatio": 1.18
         },
         {
           "prize": 1000,
           "originalCount": 1688,
-          "remaining": 242,
-          "richnessRatio": 1.18
+          "remaining": 234,
+          "richnessRatio": 1.16
         },
         {
           "prize": 500,
           "originalCount": 40169,
-          "remaining": 4809,
+          "remaining": 4769,
           "richnessRatio": 0.99
         },
         {
           "prize": 300,
           "originalCount": 50226,
-          "remaining": 5883,
+          "remaining": 5831,
           "richnessRatio": 0.97
         },
         {
           "prize": 250,
           "originalCount": 200822,
-          "remaining": 24173,
+          "remaining": 23937,
           "richnessRatio": 0.99
         },
         {
           "prize": 200,
           "originalCount": 200842,
-          "remaining": 24093,
+          "remaining": 23853,
           "richnessRatio": 0.99
         },
         {
           "prize": 150,
           "originalCount": 401588,
-          "remaining": 48521,
+          "remaining": 48069,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 401591,
-          "remaining": 48597,
+          "remaining": 48151,
           "richnessRatio": 1
         },
         {
           "prize": 75,
           "originalCount": 401585,
-          "remaining": 48916,
+          "remaining": 48439,
           "richnessRatio": 1.01
         },
         {
           "prize": 50,
           "originalCount": 803173,
-          "remaining": 98098,
+          "remaining": 97225,
           "richnessRatio": 1.01
         }
       ]
@@ -967,11 +967,11 @@
       "ticketPrice": 30,
       "totalTicketsPrinted": 6107225,
       "totalPrizeValueAtLaunch": 137599060,
-      "ticketsRemaining": 2070349,
-      "ticketsRemainingFraction": 0.33899995497136587,
-      "prizesRemainingValue": 47240735,
-      "buyAllCost": 62110470,
-      "buyAllProfit": -14869735,
+      "ticketsRemaining": 2064242,
+      "ticketsRemainingFraction": 0.33799999181297563,
+      "prizesRemainingValue": 47131300,
+      "buyAllCost": 61927260,
+      "buyAllProfit": -14795960,
       "richnessRatio": 1.01,
       "tiers": [
         {
@@ -984,54 +984,54 @@
           "prize": 25000,
           "originalCount": 15,
           "remaining": 5,
-          "richnessRatio": 0.98
+          "richnessRatio": 0.99
         },
         {
           "prize": 3000,
           "originalCount": 134,
-          "remaining": 45,
-          "richnessRatio": 0.99
+          "remaining": 44,
+          "richnessRatio": 0.97
         },
         {
           "prize": 1000,
           "originalCount": 1244,
-          "remaining": 444,
+          "remaining": 442,
           "richnessRatio": 1.05
         },
         {
           "prize": 500,
           "originalCount": 9890,
-          "remaining": 3458,
+          "remaining": 3448,
           "richnessRatio": 1.03
         },
         {
           "prize": 200,
           "originalCount": 122225,
-          "remaining": 41248,
+          "remaining": 41141,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 488578,
-          "remaining": 164644,
+          "remaining": 164256,
           "richnessRatio": 0.99
         },
         {
           "prize": 75,
           "originalCount": 183236,
-          "remaining": 62049,
+          "remaining": 61912,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 305285,
-          "remaining": 103790,
+          "remaining": 103527,
           "richnessRatio": 1
         },
         {
           "prize": 30,
           "originalCount": 610777,
-          "remaining": 208352,
+          "remaining": 207825,
           "richnessRatio": 1.01
         }
       ]
@@ -1042,11 +1042,11 @@
       "ticketPrice": 3,
       "totalTicketsPrinted": 24853750,
       "totalPrizeValueAtLaunch": 49338197,
-      "ticketsRemaining": 12402021,
-      "ticketsRemainingFraction": 0.49899998994115574,
-      "prizesRemainingValue": 23987950,
-      "buyAllCost": 37206063,
-      "buyAllProfit": -13218113,
+      "ticketsRemaining": 12352314,
+      "ticketsRemainingFraction": 0.49700001005884425,
+      "prizesRemainingValue": 23896455,
+      "buyAllCost": 37056942,
+      "buyAllProfit": -13160487,
       "richnessRatio": 0.97,
       "tiers": [
         {
@@ -1059,54 +1059,54 @@
           "prize": 5000,
           "originalCount": 71,
           "remaining": 37,
-          "richnessRatio": 1.04
+          "richnessRatio": 1.05
         },
         {
           "prize": 500,
           "originalCount": 2110,
-          "remaining": 993,
+          "remaining": 989,
           "richnessRatio": 0.94
         },
         {
           "prize": 100,
           "originalCount": 40298,
-          "remaining": 19272,
+          "remaining": 19192,
           "richnessRatio": 0.96
         },
         {
           "prize": 50,
           "originalCount": 99461,
-          "remaining": 47358,
+          "remaining": 47164,
           "richnessRatio": 0.95
         },
         {
           "prize": 20,
           "originalCount": 298297,
-          "remaining": 142627,
+          "remaining": 142023,
           "richnessRatio": 0.96
         },
         {
           "prize": 15,
           "originalCount": 347883,
-          "remaining": 166885,
+          "remaining": 166256,
           "richnessRatio": 0.96
         },
         {
           "prize": 10,
           "originalCount": 1192980,
-          "remaining": 576527,
+          "remaining": 574249,
           "richnessRatio": 0.97
         },
         {
           "prize": 5,
           "originalCount": 1391852,
-          "remaining": 683298,
+          "remaining": 680741,
           "richnessRatio": 0.98
         },
         {
           "prize": 3,
           "originalCount": 2734034,
-          "remaining": 1407925,
+          "remaining": 1403020,
           "richnessRatio": 1.03
         }
       ]
@@ -1117,11 +1117,11 @@
       "ticketPrice": 100,
       "totalTicketsPrinted": 5645205,
       "totalPrizeValueAtLaunch": 452163650,
-      "ticketsRemaining": 2517761,
-      "ticketsRemainingFraction": 0.4459999238291612,
-      "prizesRemainingValue": 202844700,
-      "buyAllCost": 251776100,
-      "buyAllProfit": -48931400,
+      "ticketsRemaining": 2512116,
+      "ticketsRemainingFraction": 0.44499996014316573,
+      "prizesRemainingValue": 202633400,
+      "buyAllCost": 251211600,
+      "buyAllProfit": -48578200,
       "richnessRatio": 1.01,
       "tiers": [
         {
@@ -1139,37 +1139,37 @@
         {
           "prize": 2500,
           "originalCount": 8277,
-          "remaining": 3754,
+          "remaining": 3739,
           "richnessRatio": 1.02
         },
         {
           "prize": 1000,
           "originalCount": 24037,
-          "remaining": 10940,
+          "remaining": 10908,
           "richnessRatio": 1.02
         },
         {
           "prize": 500,
           "originalCount": 188129,
-          "remaining": 83498,
+          "remaining": 83420,
           "richnessRatio": 1
         },
         {
           "prize": 400,
           "originalCount": 187928,
-          "remaining": 83451,
+          "remaining": 83386,
           "richnessRatio": 1
         },
         {
           "prize": 250,
           "originalCount": 188129,
-          "remaining": 83842,
+          "remaining": 83778,
           "richnessRatio": 1
         },
         {
           "prize": 200,
           "originalCount": 847331,
-          "remaining": 377899,
+          "remaining": 377595,
           "richnessRatio": 1
         }
       ]
@@ -1180,96 +1180,96 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 17339625,
       "totalPrizeValueAtLaunch": 59055775,
-      "ticketsRemaining": 4213529,
-      "ticketsRemainingFraction": 0.24300000720892176,
-      "prizesRemainingValue": 13811540,
-      "buyAllCost": 21067645,
-      "buyAllProfit": -7256105,
+      "ticketsRemaining": 4178850,
+      "ticketsRemainingFraction": 0.2410000216267653,
+      "prizesRemainingValue": 13727020,
+      "buyAllCost": 20894250,
+      "buyAllProfit": -7167230,
       "richnessRatio": 0.96,
       "tiers": [
         {
           "prize": 100000,
           "originalCount": 5,
           "remaining": 1,
-          "richnessRatio": 0.82
+          "richnessRatio": 0.83
         },
         {
           "prize": 1000,
           "originalCount": 12,
           "remaining": 5,
-          "richnessRatio": 1.71
+          "richnessRatio": 1.73
         },
         {
           "prize": 500,
           "originalCount": 2036,
-          "remaining": 450,
+          "remaining": 446,
           "richnessRatio": 0.91
         },
         {
           "prize": 400,
           "originalCount": 1720,
-          "remaining": 395,
+          "remaining": 392,
           "richnessRatio": 0.95
         },
         {
           "prize": 300,
           "originalCount": 2034,
-          "remaining": 478,
+          "remaining": 476,
           "richnessRatio": 0.97
         },
         {
           "prize": 200,
           "originalCount": 3896,
-          "remaining": 903,
-          "richnessRatio": 0.95
+          "remaining": 899,
+          "richnessRatio": 0.96
         },
         {
           "prize": 100,
           "originalCount": 57728,
-          "remaining": 12999,
+          "remaining": 12901,
           "richnessRatio": 0.93
         },
         {
           "prize": 50,
           "originalCount": 184345,
-          "remaining": 40799,
+          "remaining": 40530,
           "richnessRatio": 0.91
         },
         {
           "prize": 30,
           "originalCount": 57767,
-          "remaining": 12855,
+          "remaining": 12764,
           "richnessRatio": 0.92
         },
         {
           "prize": 25,
           "originalCount": 346762,
-          "remaining": 79823,
+          "remaining": 79324,
           "richnessRatio": 0.95
         },
         {
           "prize": 20,
           "originalCount": 288930,
-          "remaining": 66863,
+          "remaining": 66442,
           "richnessRatio": 0.95
         },
         {
           "prize": 15,
           "originalCount": 404589,
-          "remaining": 95313,
+          "remaining": 94788,
           "richnessRatio": 0.97
         },
         {
           "prize": 10,
           "originalCount": 924841,
-          "remaining": 226419,
+          "remaining": 225123,
           "richnessRatio": 1.01
         },
         {
           "prize": 5,
           "originalCount": 1792084,
-          "remaining": 449464,
-          "richnessRatio": 1.03
+          "remaining": 447022,
+          "richnessRatio": 1.04
         }
       ]
     },
@@ -1279,18 +1279,18 @@
       "ticketPrice": 10,
       "totalTicketsPrinted": 22393250,
       "totalPrizeValueAtLaunch": 156763440,
-      "ticketsRemaining": 3851639,
-      "ticketsRemainingFraction": 0.172,
-      "prizesRemainingValue": 26203690,
-      "buyAllCost": 38516390,
-      "buyAllProfit": -12312700,
+      "ticketsRemaining": 3829246,
+      "ticketsRemainingFraction": 0.17100001116407845,
+      "prizesRemainingValue": 25945950,
+      "buyAllCost": 38292460,
+      "buyAllProfit": -12346510,
       "richnessRatio": 0.97,
       "tiers": [
         {
           "prize": 250000,
           "originalCount": 10,
           "remaining": 2,
-          "richnessRatio": 1.16
+          "richnessRatio": 1.17
         },
         {
           "prize": 10000,
@@ -1301,55 +1301,55 @@
         {
           "prize": 1000,
           "originalCount": 2032,
-          "remaining": 381,
-          "richnessRatio": 1.09
+          "remaining": 373,
+          "richnessRatio": 1.07
         },
         {
           "prize": 500,
           "originalCount": 3719,
-          "remaining": 618,
-          "richnessRatio": 0.97
+          "remaining": 612,
+          "richnessRatio": 0.96
         },
         {
           "prize": 200,
           "originalCount": 22149,
-          "remaining": 3509,
-          "richnessRatio": 0.92
+          "remaining": 3463,
+          "richnessRatio": 0.91
         },
         {
           "prize": 100,
           "originalCount": 135237,
-          "remaining": 21661,
+          "remaining": 21454,
           "richnessRatio": 0.93
         },
         {
           "prize": 80,
           "originalCount": 83953,
-          "remaining": 13207,
+          "remaining": 13050,
           "richnessRatio": 0.91
         },
         {
           "prize": 50,
           "originalCount": 447865,
-          "remaining": 72089,
-          "richnessRatio": 0.94
+          "remaining": 71402,
+          "richnessRatio": 0.93
         },
         {
           "prize": 30,
           "originalCount": 1567555,
-          "remaining": 254264,
+          "remaining": 251664,
           "richnessRatio": 0.94
         },
         {
           "prize": 20,
           "originalCount": 1567547,
-          "remaining": 259682,
+          "remaining": 257089,
           "richnessRatio": 0.96
         },
         {
           "prize": 10,
           "originalCount": 2463136,
-          "remaining": 459322,
+          "remaining": 455315,
           "richnessRatio": 1.08
         }
       ]
@@ -1362,10 +1362,10 @@
       "totalPrizeValueAtLaunch": 241398915,
       "ticketsRemaining": 4686499,
       "ticketsRemainingFraction": 0.1360000058039063,
-      "prizesRemainingValue": 31742935,
+      "prizesRemainingValue": 31589055,
       "buyAllCost": 46864990,
-      "buyAllProfit": -15122055,
-      "richnessRatio": 0.97,
+      "buyAllProfit": -15275935,
+      "richnessRatio": 0.96,
       "tiers": [
         {
           "prize": 250000,
@@ -1382,56 +1382,56 @@
         {
           "prize": 1000,
           "originalCount": 1735,
-          "remaining": 248,
-          "richnessRatio": 1.05
+          "remaining": 246,
+          "richnessRatio": 1.04
         },
         {
           "prize": 500,
           "originalCount": 6337,
-          "remaining": 793,
-          "richnessRatio": 0.92
+          "remaining": 786,
+          "richnessRatio": 0.91
         },
         {
           "prize": 200,
           "originalCount": 76080,
-          "remaining": 9691,
-          "richnessRatio": 0.94
+          "remaining": 9653,
+          "richnessRatio": 0.93
         },
         {
           "prize": 100,
           "originalCount": 354588,
-          "remaining": 45236,
-          "richnessRatio": 0.94
+          "remaining": 44998,
+          "richnessRatio": 0.93
         },
         {
           "prize": 50,
           "originalCount": 689191,
-          "remaining": 88701,
-          "richnessRatio": 0.95
+          "remaining": 88260,
+          "richnessRatio": 0.94
         },
         {
           "prize": 30,
           "originalCount": 2067573,
-          "remaining": 262251,
+          "remaining": 260919,
           "richnessRatio": 0.93
         },
         {
           "prize": 20,
           "originalCount": 1378382,
-          "remaining": 179652,
-          "richnessRatio": 0.96
+          "remaining": 178758,
+          "richnessRatio": 0.95
         },
         {
           "prize": 15,
           "originalCount": 1378579,
-          "remaining": 195283,
+          "remaining": 194409,
           "richnessRatio": 1.04
         },
         {
           "prize": 10,
           "originalCount": 3790255,
-          "remaining": 546177,
-          "richnessRatio": 1.06
+          "remaining": 543779,
+          "richnessRatio": 1.05
         }
       ]
     },
@@ -1443,9 +1443,9 @@
       "totalPrizeValueAtLaunch": 175682200,
       "ticketsRemaining": 2082221,
       "ticketsRemainingFraction": 0.083,
-      "prizesRemainingValue": 13883585,
+      "prizesRemainingValue": 13823580,
       "buyAllCost": 20822210,
-      "buyAllProfit": -6938625,
+      "buyAllProfit": -6998630,
       "richnessRatio": 0.95,
       "tiers": [
         {
@@ -1469,49 +1469,49 @@
         {
           "prize": 500,
           "originalCount": 4186,
-          "remaining": 299,
-          "richnessRatio": 0.86
+          "remaining": 297,
+          "richnessRatio": 0.85
         },
         {
           "prize": 200,
           "originalCount": 54383,
-          "remaining": 4050,
-          "richnessRatio": 0.9
+          "remaining": 4028,
+          "richnessRatio": 0.89
         },
         {
           "prize": 100,
           "originalCount": 252885,
-          "remaining": 18655,
-          "richnessRatio": 0.89
+          "remaining": 18561,
+          "richnessRatio": 0.88
         },
         {
           "prize": 50,
           "originalCount": 501740,
-          "remaining": 37951,
+          "remaining": 37792,
           "richnessRatio": 0.91
         },
         {
           "prize": 30,
           "originalCount": 1505220,
-          "remaining": 110721,
-          "richnessRatio": 0.89
+          "remaining": 110184,
+          "richnessRatio": 0.88
         },
         {
           "prize": 20,
           "originalCount": 1003480,
-          "remaining": 77398,
+          "remaining": 77052,
           "richnessRatio": 0.93
         },
         {
           "prize": 15,
           "originalCount": 1003846,
-          "remaining": 88663,
+          "remaining": 88338,
           "richnessRatio": 1.06
         },
         {
           "prize": 10,
           "originalCount": 2759021,
-          "remaining": 250650,
+          "remaining": 249715,
           "richnessRatio": 1.09
         }
       ]
@@ -1522,11 +1522,11 @@
       "ticketPrice": 50,
       "totalTicketsPrinted": 4651020,
       "totalPrizeValueAtLaunch": 181260000,
-      "ticketsRemaining": 1525535,
-      "ticketsRemainingFraction": 0.3280000946029043,
-      "prizesRemainingValue": 58777200,
-      "buyAllCost": 76276750,
-      "buyAllProfit": -17499550,
+      "ticketsRemaining": 1520884,
+      "ticketsRemainingFraction": 0.32700009890303633,
+      "prizesRemainingValue": 58609100,
+      "buyAllCost": 76044200,
+      "buyAllProfit": -17435100,
       "richnessRatio": 0.99,
       "tiers": [
         {
@@ -1538,49 +1538,49 @@
         {
           "prize": 10000,
           "originalCount": 31,
-          "remaining": 13,
-          "richnessRatio": 1.28
+          "remaining": 12,
+          "richnessRatio": 1.18
         },
         {
           "prize": 2000,
           "originalCount": 1019,
-          "remaining": 358,
+          "remaining": 357,
           "richnessRatio": 1.07
         },
         {
           "prize": 500,
           "originalCount": 46836,
-          "remaining": 15305,
+          "remaining": 15256,
           "richnessRatio": 1
         },
         {
           "prize": 400,
           "originalCount": 65950,
-          "remaining": 21543,
+          "remaining": 21475,
           "richnessRatio": 1
         },
         {
           "prize": 250,
           "originalCount": 77490,
-          "remaining": 25304,
+          "remaining": 25232,
           "richnessRatio": 1
         },
         {
           "prize": 150,
           "originalCount": 290734,
-          "remaining": 95090,
+          "remaining": 94853,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 406919,
-          "remaining": 133351,
+          "remaining": 132996,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 348790,
-          "remaining": 114738,
+          "remaining": 114431,
           "richnessRatio": 1
         }
       ]
@@ -1591,35 +1591,35 @@
       "ticketPrice": 20,
       "totalTicketsPrinted": 4965650,
       "totalPrizeValueAtLaunch": 74490800,
-      "ticketsRemaining": 2885043,
-      "ticketsRemainingFraction": 0.5810000704842266,
-      "prizesRemainingValue": 43291500,
-      "buyAllCost": 57700860,
-      "buyAllProfit": -14409360,
+      "ticketsRemaining": 2870146,
+      "ticketsRemainingFraction": 0.5780000604150514,
+      "prizesRemainingValue": 43097500,
+      "buyAllCost": 57402920,
+      "buyAllProfit": -14305420,
       "richnessRatio": 1,
       "tiers": [
         {
           "prize": 1000,
           "originalCount": 2974,
-          "remaining": 1785,
+          "remaining": 1775,
           "richnessRatio": 1.03
         },
         {
           "prize": 500,
           "originalCount": 23858,
-          "remaining": 13972,
+          "remaining": 13907,
           "richnessRatio": 1.01
         },
         {
           "prize": 200,
           "originalCount": 99302,
-          "remaining": 57040,
+          "remaining": 56784,
           "richnessRatio": 0.99
         },
         {
           "prize": 100,
           "originalCount": 397274,
-          "remaining": 231125,
+          "remaining": 230122,
           "richnessRatio": 1
         }
       ]
@@ -1630,59 +1630,59 @@
       "ticketPrice": 50,
       "totalTicketsPrinted": 5002420,
       "totalPrizeValueAtLaunch": 195371150,
-      "ticketsRemaining": 2010973,
-      "ticketsRemainingFraction": 0.4020000319845195,
-      "prizesRemainingValue": 80639300,
-      "buyAllCost": 100548650,
-      "buyAllProfit": -19909350,
+      "ticketsRemaining": 2005970,
+      "ticketsRemainingFraction": 0.40099991604063634,
+      "prizesRemainingValue": 80427550,
+      "buyAllCost": 100298500,
+      "buyAllProfit": -19870950,
       "richnessRatio": 1.03,
       "tiers": [
         {
           "prize": 1000000,
           "originalCount": 10,
           "remaining": 6,
-          "richnessRatio": 1.49
+          "richnessRatio": 1.5
         },
         {
           "prize": 5000,
           "originalCount": 101,
           "remaining": 44,
-          "richnessRatio": 1.08
+          "richnessRatio": 1.09
         },
         {
           "prize": 1000,
           "originalCount": 506,
-          "remaining": 223,
-          "richnessRatio": 1.1
+          "remaining": 222,
+          "richnessRatio": 1.09
         },
         {
           "prize": 500,
           "originalCount": 62975,
-          "remaining": 25425,
+          "remaining": 25341,
           "richnessRatio": 1
         },
         {
           "prize": 300,
           "originalCount": 71890,
-          "remaining": 29095,
+          "remaining": 29002,
           "richnessRatio": 1.01
         },
         {
           "prize": 200,
           "originalCount": 250121,
-          "remaining": 100339,
+          "remaining": 100055,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 562893,
-          "remaining": 225957,
+          "remaining": 225397,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 499843,
-          "remaining": 201836,
+          "remaining": 201275,
           "richnessRatio": 1
         }
       ]
@@ -1693,18 +1693,18 @@
       "ticketPrice": 20,
       "totalTicketsPrinted": 6073475,
       "totalPrizeValueAtLaunch": 91051070,
-      "ticketsRemaining": 4403269,
-      "ticketsRemainingFraction": 0.7249999382561054,
-      "prizesRemainingValue": 66072170,
-      "buyAllCost": 88065380,
-      "buyAllProfit": -21993210,
+      "ticketsRemaining": 4391122,
+      "ticketsRemainingFraction": 0.7229999300235862,
+      "prizesRemainingValue": 65849755,
+      "buyAllCost": 87822440,
+      "buyAllProfit": -21972685,
       "richnessRatio": 1,
       "tiers": [
         {
           "prize": 1000000,
           "originalCount": 4,
           "remaining": 3,
-          "richnessRatio": 1.03
+          "richnessRatio": 1.04
         },
         {
           "prize": 10000,
@@ -1715,43 +1715,43 @@
         {
           "prize": 2000,
           "originalCount": 149,
-          "remaining": 113,
-          "richnessRatio": 1.05
+          "remaining": 112,
+          "richnessRatio": 1.04
         },
         {
           "prize": 500,
           "originalCount": 4061,
-          "remaining": 2960,
+          "remaining": 2952,
           "richnessRatio": 1.01
         },
         {
           "prize": 200,
           "originalCount": 67719,
-          "remaining": 49063,
+          "remaining": 48888,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 303611,
-          "remaining": 219544,
+          "remaining": 218776,
           "richnessRatio": 1
         },
         {
           "prize": 75,
           "originalCount": 121494,
-          "remaining": 88050,
+          "remaining": 87709,
           "richnessRatio": 1
         },
         {
           "prize": 40,
           "originalCount": 486024,
-          "remaining": 351880,
+          "remaining": 350668,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 607233,
-          "remaining": 442011,
+          "remaining": 440483,
           "richnessRatio": 1
         }
       ]
@@ -1762,65 +1762,65 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 4998150,
       "totalPrizeValueAtLaunch": 17009730,
-      "ticketsRemaining": 4058498,
-      "ticketsRemainingFraction": 0.8120000400148055,
-      "prizesRemainingValue": 13727055,
-      "buyAllCost": 20292490,
-      "buyAllProfit": -6565435,
+      "ticketsRemaining": 4018513,
+      "ticketsRemainingFraction": 0.804000080029611,
+      "prizesRemainingValue": 13576855,
+      "buyAllCost": 20092565,
+      "buyAllProfit": -6515710,
       "richnessRatio": 0.99,
       "tiers": [
         {
           "prize": 100000,
           "originalCount": 4,
           "remaining": 3,
-          "richnessRatio": 0.92
+          "richnessRatio": 0.93
         },
         {
           "prize": 1000,
           "originalCount": 60,
-          "remaining": 50,
-          "richnessRatio": 1.03
+          "remaining": 48,
+          "richnessRatio": 1
         },
         {
           "prize": 500,
           "originalCount": 500,
-          "remaining": 406,
+          "remaining": 401,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 19717,
-          "remaining": 15841,
+          "remaining": 15629,
           "richnessRatio": 0.99
         },
         {
           "prize": 50,
           "originalCount": 66642,
-          "remaining": 53509,
+          "remaining": 52907,
           "richnessRatio": 0.99
         },
         {
           "prize": 20,
           "originalCount": 133284,
-          "remaining": 107443,
+          "remaining": 106271,
           "richnessRatio": 0.99
         },
         {
           "prize": 15,
           "originalCount": 133284,
-          "remaining": 107591,
+          "remaining": 106429,
           "richnessRatio": 0.99
         },
         {
           "prize": 10,
           "originalCount": 366515,
-          "remaining": 297068,
+          "remaining": 293903,
           "richnessRatio": 1
         },
         {
           "prize": 5,
           "originalCount": 533168,
-          "remaining": 436220,
+          "remaining": 431844,
           "richnessRatio": 1.01
         }
       ]
@@ -1831,11 +1831,11 @@
       "ticketPrice": 20,
       "totalTicketsPrinted": 6114525,
       "totalPrizeValueAtLaunch": 91678975,
-      "ticketsRemaining": 2745422,
-      "ticketsRemainingFraction": 0.4490000449748754,
-      "prizesRemainingValue": 40242285,
-      "buyAllCost": 54908440,
-      "buyAllProfit": -14666155,
+      "ticketsRemaining": 2739307,
+      "ticketsRemainingFraction": 0.4479999672909997,
+      "prizesRemainingValue": 40138335,
+      "buyAllCost": 54786140,
+      "buyAllProfit": -14647805,
       "richnessRatio": 0.98,
       "tiers": [
         {
@@ -1859,37 +1859,37 @@
         {
           "prize": 500,
           "originalCount": 3897,
-          "remaining": 1739,
+          "remaining": 1737,
           "richnessRatio": 0.99
         },
         {
           "prize": 200,
           "originalCount": 55959,
-          "remaining": 24970,
+          "remaining": 24895,
           "richnessRatio": 0.99
         },
         {
           "prize": 100,
           "originalCount": 293490,
-          "remaining": 130815,
+          "remaining": 130447,
           "richnessRatio": 0.99
         },
         {
           "prize": 75,
           "originalCount": 97871,
-          "remaining": 43953,
+          "remaining": 43829,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 489077,
-          "remaining": 218887,
+          "remaining": 218358,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 636025,
-          "remaining": 287473,
+          "remaining": 286703,
           "richnessRatio": 1.01
         }
       ]
@@ -1900,18 +1900,18 @@
       "ticketPrice": 2,
       "totalTicketsPrinted": 9066375,
       "totalPrizeValueAtLaunch": 11869834,
-      "ticketsRemaining": 8866915,
-      "ticketsRemainingFraction": 0.9780000275744165,
-      "prizesRemainingValue": 11600770,
-      "buyAllCost": 17733830,
-      "buyAllProfit": -6133060,
+      "ticketsRemaining": 8821583,
+      "ticketsRemainingFraction": 0.9730000137872082,
+      "prizesRemainingValue": 11539879,
+      "buyAllCost": 17643166,
+      "buyAllProfit": -6103287,
       "richnessRatio": 1,
       "tiers": [
         {
           "prize": 30000,
           "originalCount": 6,
           "remaining": 6,
-          "richnessRatio": 1.02
+          "richnessRatio": 1.03
         },
         {
           "prize": 1000,
@@ -1922,55 +1922,55 @@
         {
           "prize": 300,
           "originalCount": 2812,
-          "remaining": 2750,
+          "remaining": 2735,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 9629,
-          "remaining": 9399,
+          "remaining": 9345,
           "richnessRatio": 1
         },
         {
           "prize": 60,
           "originalCount": 7669,
-          "remaining": 7480,
+          "remaining": 7440,
           "richnessRatio": 1
         },
         {
           "prize": 40,
           "originalCount": 14564,
-          "remaining": 14184,
+          "remaining": 14102,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 60631,
-          "remaining": 59159,
+          "remaining": 58815,
           "richnessRatio": 1
         },
         {
           "prize": 10,
           "originalCount": 217475,
-          "remaining": 212167,
+          "remaining": 210991,
           "richnessRatio": 1
         },
         {
           "prize": 6,
           "originalCount": 205347,
-          "remaining": 200707,
+          "remaining": 199644,
           "richnessRatio": 1
         },
         {
           "prize": 3,
           "originalCount": 652288,
-          "remaining": 638038,
+          "remaining": 634761,
           "richnessRatio": 1
         },
         {
           "prize": 2,
           "originalCount": 1112159,
-          "remaining": 1088752,
+          "remaining": 1083521,
           "richnessRatio": 1
         }
       ]
@@ -1981,11 +1981,11 @@
       "ticketPrice": 3,
       "totalTicketsPrinted": 17205625,
       "totalPrizeValueAtLaunch": 33237038,
-      "ticketsRemaining": 10134113,
-      "ticketsRemainingFraction": 0.5889999927349341,
-      "prizesRemainingValue": 19452863,
-      "buyAllCost": 30402339,
-      "buyAllProfit": -10949476,
+      "ticketsRemaining": 10116908,
+      "ticketsRemainingFraction": 0.5880000290602637,
+      "prizesRemainingValue": 19437236,
+      "buyAllCost": 30350724,
+      "buyAllProfit": -10913488,
       "richnessRatio": 0.99,
       "tiers": [
         {
@@ -2015,49 +2015,49 @@
         {
           "prize": 90,
           "originalCount": 10772,
-          "remaining": 6235,
+          "remaining": 6232,
           "richnessRatio": 0.98
         },
         {
           "prize": 45,
           "originalCount": 17217,
-          "remaining": 9893,
+          "remaining": 9883,
           "richnessRatio": 0.98
         },
         {
           "prize": 30,
           "originalCount": 103266,
-          "remaining": 60035,
+          "remaining": 59982,
           "richnessRatio": 0.99
         },
         {
           "prize": 20,
           "originalCount": 240691,
-          "remaining": 139278,
+          "remaining": 139154,
           "richnessRatio": 0.98
         },
         {
           "prize": 15,
           "originalCount": 516273,
-          "remaining": 300513,
+          "remaining": 300242,
           "richnessRatio": 0.99
         },
         {
           "prize": 10,
           "originalCount": 619463,
-          "remaining": 360954,
+          "remaining": 360686,
           "richnessRatio": 0.99
         },
         {
           "prize": 5,
           "originalCount": 688271,
-          "remaining": 406492,
+          "remaining": 406177,
           "richnessRatio": 1
         },
         {
           "prize": 3,
           "originalCount": 1720521,
-          "remaining": 1022991,
+          "remaining": 1022152,
           "richnessRatio": 1.01
         }
       ]
@@ -2070,9 +2070,9 @@
       "totalPrizeValueAtLaunch": 80027310,
       "ticketsRemaining": 3955881,
       "ticketsRemainingFraction": 0.335,
-      "prizesRemainingValue": 26930960,
+      "prizesRemainingValue": 26897210,
       "buyAllCost": 39558810,
-      "buyAllProfit": -12627850,
+      "buyAllProfit": -12661600,
       "richnessRatio": 1,
       "tiers": [
         {
@@ -2102,37 +2102,37 @@
         {
           "prize": 200,
           "originalCount": 15015,
-          "remaining": 4924,
+          "remaining": 4915,
           "richnessRatio": 0.98
         },
         {
           "prize": 100,
           "originalCount": 116898,
-          "remaining": 38359,
+          "remaining": 38315,
           "richnessRatio": 0.98
         },
         {
           "prize": 50,
           "originalCount": 472544,
-          "remaining": 155718,
+          "remaining": 155519,
           "richnessRatio": 0.98
         },
         {
           "prize": 30,
           "originalCount": 354144,
-          "remaining": 117336,
+          "remaining": 117167,
           "richnessRatio": 0.99
         },
         {
           "prize": 20,
           "originalCount": 826316,
-          "remaining": 275140,
+          "remaining": 274779,
           "richnessRatio": 0.99
         },
         {
           "prize": 10,
           "originalCount": 1180617,
-          "remaining": 402448,
+          "remaining": 401917,
           "richnessRatio": 1.02
         }
       ]
@@ -2145,9 +2145,9 @@
       "totalPrizeValueAtLaunch": 103002290,
       "ticketsRemaining": 2524533,
       "ticketsRemainingFraction": 0.3539999579328187,
-      "prizesRemainingValue": 36925620,
+      "prizesRemainingValue": 36891060,
       "buyAllCost": 50490660,
-      "buyAllProfit": -13565040,
+      "buyAllProfit": -13599600,
       "richnessRatio": 1.01,
       "tiers": [
         {
@@ -2171,37 +2171,37 @@
         {
           "prize": 500,
           "originalCount": 6537,
-          "remaining": 2290,
+          "remaining": 2289,
           "richnessRatio": 0.99
         },
         {
           "prize": 200,
           "originalCount": 46728,
-          "remaining": 16445,
+          "remaining": 16426,
           "richnessRatio": 0.99
         },
         {
           "prize": 100,
           "originalCount": 427807,
-          "remaining": 150299,
+          "remaining": 150151,
           "richnessRatio": 0.99
         },
         {
           "prize": 50,
           "originalCount": 285297,
-          "remaining": 100680,
+          "remaining": 100578,
           "richnessRatio": 1
         },
         {
           "prize": 40,
           "originalCount": 356634,
-          "remaining": 125633,
-          "richnessRatio": 1
+          "remaining": 125513,
+          "richnessRatio": 0.99
         },
         {
           "prize": 20,
           "originalCount": 713264,
-          "remaining": 254620,
+          "remaining": 254342,
           "richnessRatio": 1.01
         }
       ]
@@ -2212,47 +2212,47 @@
       "ticketPrice": 2,
       "totalTicketsPrinted": 9173750,
       "totalPrizeValueAtLaunch": 11917494,
-      "ticketsRemaining": 4063971,
-      "ticketsRemainingFraction": 0.44299997274833086,
-      "prizesRemainingValue": 5149020,
-      "buyAllCost": 8127942,
-      "buyAllProfit": -2978922,
+      "ticketsRemaining": 4054797,
+      "ticketsRemainingFraction": 0.44199994549666166,
+      "prizesRemainingValue": 5142798,
+      "buyAllCost": 8109594,
+      "buyAllProfit": -2966796,
       "richnessRatio": 0.98,
       "tiers": [
         {
           "prize": 200,
           "originalCount": 7609,
-          "remaining": 3193,
+          "remaining": 3187,
           "richnessRatio": 0.95
         },
         {
           "prize": 50,
           "originalCount": 22971,
-          "remaining": 9743,
+          "remaining": 9737,
           "richnessRatio": 0.96
         },
         {
           "prize": 20,
           "originalCount": 110077,
-          "remaining": 46533,
-          "richnessRatio": 0.95
+          "remaining": 46471,
+          "richnessRatio": 0.96
         },
         {
           "prize": 10,
           "originalCount": 220188,
-          "remaining": 94523,
+          "remaining": 94400,
           "richnessRatio": 0.97
         },
         {
           "prize": 5,
           "originalCount": 587116,
-          "remaining": 256982,
+          "remaining": 256710,
           "richnessRatio": 0.99
         },
         {
           "prize": 2,
           "originalCount": 954072,
-          "remaining": 431235,
+          "remaining": 430789,
           "richnessRatio": 1.02
         }
       ]
@@ -2263,65 +2263,65 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 5138550,
       "totalPrizeValueAtLaunch": 17479985,
-      "ticketsRemaining": 2147914,
-      "ticketsRemainingFraction": 0.41800001946074283,
-      "prizesRemainingValue": 7161040,
-      "buyAllCost": 10739570,
-      "buyAllProfit": -3578530,
+      "ticketsRemaining": 2122221,
+      "ticketsRemainingFraction": 0.4129999708088858,
+      "prizesRemainingValue": 7080945,
+      "buyAllCost": 10611105,
+      "buyAllProfit": -3530160,
       "richnessRatio": 0.98,
       "tiers": [
         {
           "prize": 100000,
           "originalCount": 5,
           "remaining": 2,
-          "richnessRatio": 0.96
+          "richnessRatio": 0.97
         },
         {
           "prize": 1000,
           "originalCount": 50,
-          "remaining": 18,
-          "richnessRatio": 0.86
+          "remaining": 17,
+          "richnessRatio": 0.82
         },
         {
           "prize": 500,
           "originalCount": 538,
-          "remaining": 211,
-          "richnessRatio": 0.94
+          "remaining": 210,
+          "richnessRatio": 0.95
         },
         {
           "prize": 250,
           "originalCount": 2172,
-          "remaining": 850,
-          "richnessRatio": 0.94
+          "remaining": 838,
+          "richnessRatio": 0.93
         },
         {
           "prize": 100,
           "originalCount": 12164,
-          "remaining": 4916,
+          "remaining": 4861,
           "richnessRatio": 0.97
         },
         {
           "prize": 50,
           "originalCount": 34220,
-          "remaining": 13723,
+          "remaining": 13566,
           "richnessRatio": 0.96
         },
         {
           "prize": 25,
           "originalCount": 91490,
-          "remaining": 36989,
+          "remaining": 36538,
           "richnessRatio": 0.97
         },
         {
           "prize": 15,
           "originalCount": 559437,
-          "remaining": 229572,
+          "remaining": 226952,
           "richnessRatio": 0.98
         },
         {
           "prize": 5,
           "originalCount": 502356,
-          "remaining": 215797,
+          "remaining": 213463,
           "richnessRatio": 1.03
         }
       ]
@@ -2332,71 +2332,71 @@
       "ticketPrice": 10,
       "totalTicketsPrinted": 8161700,
       "totalPrizeValueAtLaunch": 57194620,
-      "ticketsRemaining": 7818909,
-      "ticketsRemainingFraction": 0.9580000490093975,
-      "prizesRemainingValue": 54844660,
-      "buyAllCost": 78189090,
-      "buyAllProfit": -23344430,
+      "ticketsRemaining": 7761777,
+      "ticketsRemainingFraction": 0.9510000367570481,
+      "prizesRemainingValue": 54431420,
+      "buyAllCost": 77617770,
+      "buyAllProfit": -23186350,
       "richnessRatio": 1,
       "tiers": [
         {
           "prize": 250000,
           "originalCount": 5,
           "remaining": 5,
-          "richnessRatio": 1.04
+          "richnessRatio": 1.05
         },
         {
           "prize": 10000,
           "originalCount": 10,
           "remaining": 10,
-          "richnessRatio": 1.04
+          "richnessRatio": 1.05
         },
         {
           "prize": 1000,
           "originalCount": 72,
-          "remaining": 70,
+          "remaining": 69,
           "richnessRatio": 1.01
         },
         {
           "prize": 500,
           "originalCount": 901,
-          "remaining": 872,
-          "richnessRatio": 1.01
+          "remaining": 857,
+          "richnessRatio": 1
         },
         {
           "prize": 300,
           "originalCount": 971,
-          "remaining": 919,
+          "remaining": 918,
           "richnessRatio": 0.99
         },
         {
           "prize": 100,
           "originalCount": 22526,
-          "remaining": 21607,
+          "remaining": 21447,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 489777,
-          "remaining": 468783,
+          "remaining": 465123,
           "richnessRatio": 1
         },
         {
           "prize": 30,
           "originalCount": 326467,
-          "remaining": 312738,
+          "remaining": 310377,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 543855,
-          "remaining": 521104,
+          "remaining": 517143,
           "richnessRatio": 1
         },
         {
           "prize": 10,
           "originalCount": 761826,
-          "remaining": 730889,
+          "remaining": 725350,
           "richnessRatio": 1
         }
       ]
@@ -2407,18 +2407,18 @@
       "ticketPrice": 10,
       "totalTicketsPrinted": 30139300,
       "totalPrizeValueAtLaunch": 211174790,
-      "ticketsRemaining": 25347151,
-      "ticketsRemainingFraction": 0.8409999900462187,
-      "prizesRemainingValue": 177803800,
-      "buyAllCost": 253471510,
-      "buyAllProfit": -75667710,
+      "ticketsRemaining": 25317012,
+      "ticketsRemainingFraction": 0.84,
+      "prizesRemainingValue": 177505730,
+      "buyAllCost": 253170120,
+      "buyAllProfit": -75664390,
       "richnessRatio": 1,
       "tiers": [
         {
           "prize": 250000,
           "originalCount": 14,
           "remaining": 13,
-          "richnessRatio": 1.1
+          "richnessRatio": 1.11
         },
         {
           "prize": 5000,
@@ -2429,55 +2429,55 @@
         {
           "prize": 1000,
           "originalCount": 1526,
-          "remaining": 1294,
+          "remaining": 1290,
           "richnessRatio": 1.01
         },
         {
           "prize": 500,
           "originalCount": 5023,
-          "remaining": 4228,
+          "remaining": 4220,
           "richnessRatio": 1
         },
         {
           "prize": 200,
           "originalCount": 65261,
-          "remaining": 54776,
+          "remaining": 54681,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 298968,
-          "remaining": 250796,
+          "remaining": 250369,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 602786,
-          "remaining": 505909,
+          "remaining": 505061,
           "richnessRatio": 1
         },
         {
           "prize": 30,
           "originalCount": 1808358,
-          "remaining": 1517737,
+          "remaining": 1515139,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 1205572,
-          "remaining": 1013069,
+          "remaining": 1011289,
           "richnessRatio": 1
         },
         {
           "prize": 15,
           "originalCount": 1205176,
-          "remaining": 1015000,
+          "remaining": 1013288,
           "richnessRatio": 1
         },
         {
           "prize": 10,
           "originalCount": 3315917,
-          "remaining": 2795706,
+          "remaining": 2791031,
           "richnessRatio": 1
         }
       ]
@@ -2488,11 +2488,11 @@
       "ticketPrice": 20,
       "totalTicketsPrinted": 6064025,
       "totalPrizeValueAtLaunch": 91092830,
-      "ticketsRemaining": 2152729,
-      "ticketsRemainingFraction": 0.3550000206133715,
-      "prizesRemainingValue": 32829660,
-      "buyAllCost": 43054580,
-      "buyAllProfit": -10224920,
+      "ticketsRemaining": 2146665,
+      "ticketsRemainingFraction": 0.3540000247360458,
+      "prizesRemainingValue": 32772930,
+      "buyAllCost": 42933300,
+      "buyAllProfit": -10160370,
       "richnessRatio": 1.02,
       "tiers": [
         {
@@ -2516,31 +2516,31 @@
         {
           "prize": 500,
           "originalCount": 3084,
-          "remaining": 1123,
+          "remaining": 1122,
           "richnessRatio": 1.03
         },
         {
           "prize": 200,
           "originalCount": 71653,
-          "remaining": 25554,
-          "richnessRatio": 1
+          "remaining": 25515,
+          "richnessRatio": 1.01
         },
         {
           "prize": 100,
           "originalCount": 291191,
-          "remaining": 102164,
+          "remaining": 101977,
           "richnessRatio": 0.99
         },
         {
           "prize": 50,
           "originalCount": 582417,
-          "remaining": 206034,
+          "remaining": 205631,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 629764,
-          "remaining": 225113,
+          "remaining": 224634,
           "richnessRatio": 1.01
         }
       ]
@@ -2551,11 +2551,11 @@
       "ticketPrice": 10,
       "totalTicketsPrinted": 7911300,
       "totalPrizeValueAtLaunch": 55429660,
-      "ticketsRemaining": 3259456,
-      "ticketsRemainingFraction": 0.4120000505605905,
-      "prizesRemainingValue": 23109830,
-      "buyAllCost": 32594560,
-      "buyAllProfit": -9484730,
+      "ticketsRemaining": 3251544,
+      "ticketsRemainingFraction": 0.4109999620795571,
+      "prizesRemainingValue": 23077890,
+      "buyAllCost": 32515440,
+      "buyAllProfit": -9437550,
       "richnessRatio": 1.01,
       "tiers": [
         {
@@ -2568,60 +2568,60 @@
           "prize": 10000,
           "originalCount": 20,
           "remaining": 11,
-          "richnessRatio": 1.33
+          "richnessRatio": 1.34
         },
         {
           "prize": 5000,
           "originalCount": 26,
           "remaining": 10,
-          "richnessRatio": 0.93
+          "richnessRatio": 0.94
         },
         {
           "prize": 1000,
           "originalCount": 394,
-          "remaining": 170,
-          "richnessRatio": 1.05
+          "remaining": 168,
+          "richnessRatio": 1.04
         },
         {
           "prize": 500,
           "originalCount": 2646,
-          "remaining": 1084,
-          "richnessRatio": 0.99
+          "remaining": 1083,
+          "richnessRatio": 1
         },
         {
           "prize": 200,
           "originalCount": 17458,
-          "remaining": 7121,
+          "remaining": 7113,
           "richnessRatio": 0.99
         },
         {
           "prize": 100,
           "originalCount": 72523,
-          "remaining": 29491,
+          "remaining": 29446,
           "richnessRatio": 0.99
         },
         {
           "prize": 50,
           "originalCount": 276930,
-          "remaining": 112401,
+          "remaining": 112250,
           "richnessRatio": 0.99
         },
         {
           "prize": 30,
           "originalCount": 276843,
-          "remaining": 112863,
+          "remaining": 112680,
           "richnessRatio": 0.99
         },
         {
           "prize": 20,
           "originalCount": 474627,
-          "remaining": 196200,
+          "remaining": 195961,
           "richnessRatio": 1
         },
         {
           "prize": 10,
           "originalCount": 949443,
-          "remaining": 393459,
+          "remaining": 392907,
           "richnessRatio": 1.01
         }
       ]
@@ -2634,9 +2634,9 @@
       "totalPrizeValueAtLaunch": 91747770,
       "ticketsRemaining": 3114609,
       "ticketsRemainingFraction": 0.5089999714009061,
-      "prizesRemainingValue": 46595290,
+      "prizesRemainingValue": 46548230,
       "buyAllCost": 62292180,
-      "buyAllProfit": -15696890,
+      "buyAllProfit": -15743950,
       "richnessRatio": 1,
       "tiers": [
         {
@@ -2660,37 +2660,37 @@
         {
           "prize": 500,
           "originalCount": 9163,
-          "remaining": 4636,
+          "remaining": 4629,
           "richnessRatio": 0.99
         },
         {
           "prize": 200,
           "originalCount": 84141,
-          "remaining": 42710,
+          "remaining": 42671,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 193821,
-          "remaining": 98375,
+          "remaining": 98281,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 489737,
-          "remaining": 248571,
+          "remaining": 248297,
           "richnessRatio": 1
         },
         {
           "prize": 40,
           "originalCount": 183489,
-          "remaining": 93214,
+          "remaining": 93113,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 733928,
-          "remaining": 375234,
+          "remaining": 374803,
           "richnessRatio": 1
         }
       ]
@@ -2701,11 +2701,11 @@
       "ticketPrice": 30,
       "totalTicketsPrinted": 8197000,
       "totalPrizeValueAtLaunch": 184308330,
-      "ticketsRemaining": 4606714,
-      "ticketsRemainingFraction": 0.562,
-      "prizesRemainingValue": 102952710,
-      "buyAllCost": 138201420,
-      "buyAllProfit": -35248710,
+      "ticketsRemaining": 4598517,
+      "ticketsRemainingFraction": 0.561,
+      "prizesRemainingValue": 102691560,
+      "buyAllCost": 137955510,
+      "buyAllProfit": -35263950,
       "richnessRatio": 0.99,
       "tiers": [
         {
@@ -2717,43 +2717,43 @@
         {
           "prize": 3000,
           "originalCount": 103,
-          "remaining": 64,
-          "richnessRatio": 1.11
+          "remaining": 63,
+          "richnessRatio": 1.09
         },
         {
           "prize": 500,
           "originalCount": 15412,
-          "remaining": 8644,
+          "remaining": 8618,
           "richnessRatio": 1
         },
         {
           "prize": 300,
           "originalCount": 127869,
-          "remaining": 71497,
+          "remaining": 71301,
           "richnessRatio": 0.99
         },
         {
           "prize": 150,
           "originalCount": 204963,
-          "remaining": 114987,
+          "remaining": 114694,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 410035,
-          "remaining": 229741,
+          "remaining": 229158,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 573722,
-          "remaining": 322636,
+          "remaining": 321773,
           "richnessRatio": 1
         },
         {
           "prize": 30,
           "originalCount": 983286,
-          "remaining": 554522,
+          "remaining": 553157,
           "richnessRatio": 1
         }
       ]
@@ -2764,11 +2764,11 @@
       "ticketPrice": 10,
       "totalTicketsPrinted": 8190100,
       "totalPrizeValueAtLaunch": 57314530,
-      "ticketsRemaining": 3947628,
-      "ticketsRemainingFraction": 0.48199997558027374,
-      "prizesRemainingValue": 27294990,
-      "buyAllCost": 39476280,
-      "buyAllProfit": -12181290,
+      "ticketsRemaining": 3939438,
+      "ticketsRemainingFraction": 0.48099998779013686,
+      "prizesRemainingValue": 27235610,
+      "buyAllCost": 39394380,
+      "buyAllProfit": -12158770,
       "richnessRatio": 0.99,
       "tiers": [
         {
@@ -2781,48 +2781,48 @@
           "prize": 10000,
           "originalCount": 12,
           "remaining": 5,
-          "richnessRatio": 0.86
+          "richnessRatio": 0.87
         },
         {
           "prize": 1000,
           "originalCount": 276,
-          "remaining": 141,
-          "richnessRatio": 1.06
+          "remaining": 140,
+          "richnessRatio": 1.05
         },
         {
           "prize": 500,
           "originalCount": 7748,
-          "remaining": 3678,
+          "remaining": 3667,
           "richnessRatio": 0.98
         },
         {
           "prize": 100,
           "originalCount": 133012,
-          "remaining": 63091,
+          "remaining": 62946,
           "richnessRatio": 0.98
         },
         {
           "prize": 50,
           "originalCount": 163802,
-          "remaining": 77810,
+          "remaining": 77670,
           "richnessRatio": 0.99
         },
         {
           "prize": 30,
           "originalCount": 327604,
-          "remaining": 156209,
+          "remaining": 155885,
           "richnessRatio": 0.99
         },
         {
           "prize": 20,
           "originalCount": 573378,
-          "remaining": 273998,
+          "remaining": 273410,
           "richnessRatio": 0.99
         },
         {
           "prize": 10,
           "originalCount": 900755,
-          "remaining": 439916,
+          "remaining": 438926,
           "richnessRatio": 1.01
         }
       ]
@@ -2833,11 +2833,11 @@
       "ticketPrice": 1,
       "totalTicketsPrinted": 16274700,
       "totalPrizeValueAtLaunch": 9790993,
-      "ticketsRemaining": 7990878,
-      "ticketsRemainingFraction": 0.49100001843351954,
-      "prizesRemainingValue": 4607042,
-      "buyAllCost": 7990878,
-      "buyAllProfit": -3383836,
+      "ticketsRemaining": 7958328,
+      "ticketsRemainingFraction": 0.4889999815664805,
+      "prizesRemainingValue": 4589481,
+      "buyAllCost": 7958328,
+      "buyAllProfit": -3368847,
       "richnessRatio": 0.96,
       "tiers": [
         {
@@ -2849,55 +2849,55 @@
         {
           "prize": 90,
           "originalCount": 1171,
-          "remaining": 469,
-          "richnessRatio": 0.82
+          "remaining": 466,
+          "richnessRatio": 0.81
         },
         {
           "prize": 60,
           "originalCount": 1235,
-          "remaining": 538,
-          "richnessRatio": 0.89
+          "remaining": 534,
+          "richnessRatio": 0.88
         },
         {
           "prize": 30,
           "originalCount": 5058,
-          "remaining": 2146,
+          "remaining": 2135,
           "richnessRatio": 0.86
         },
         {
           "prize": 20,
           "originalCount": 108498,
-          "remaining": 48595,
+          "remaining": 48386,
           "richnessRatio": 0.91
         },
         {
           "prize": 10,
           "originalCount": 135690,
-          "remaining": 58870,
+          "remaining": 58613,
           "richnessRatio": 0.88
         },
         {
           "prize": 6,
           "originalCount": 189989,
-          "remaining": 89058,
+          "remaining": 88703,
           "richnessRatio": 0.95
         },
         {
           "prize": 3,
           "originalCount": 325327,
-          "remaining": 148784,
+          "remaining": 148215,
           "richnessRatio": 0.93
         },
         {
           "prize": 2,
           "originalCount": 1084759,
-          "remaining": 560282,
+          "remaining": 558542,
           "richnessRatio": 1.05
         },
         {
           "prize": 1,
           "originalCount": 1627470,
-          "remaining": 797808,
+          "remaining": 795154,
           "richnessRatio": 1
         }
       ]
@@ -2908,11 +2908,11 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 10153650,
       "totalPrizeValueAtLaunch": 32671070,
-      "ticketsRemaining": 4102075,
-      "ticketsRemainingFraction": 0.4040000393947004,
-      "prizesRemainingValue": 12774470,
-      "buyAllCost": 20510375,
-      "buyAllProfit": -7735905,
+      "ticketsRemaining": 4091921,
+      "ticketsRemainingFraction": 0.4030000049243376,
+      "prizesRemainingValue": 12758550,
+      "buyAllCost": 20459605,
+      "buyAllProfit": -7701055,
       "richnessRatio": 0.97,
       "tiers": [
         {
@@ -2931,7 +2931,7 @@
           "prize": 1000,
           "originalCount": 103,
           "remaining": 43,
-          "richnessRatio": 1.03
+          "richnessRatio": 1.04
         },
         {
           "prize": 500,
@@ -2942,43 +2942,43 @@
         {
           "prize": 200,
           "originalCount": 4222,
-          "remaining": 1638,
+          "remaining": 1636,
           "richnessRatio": 0.96
         },
         {
           "prize": 100,
           "originalCount": 21507,
-          "remaining": 8384,
-          "richnessRatio": 0.96
+          "remaining": 8372,
+          "richnessRatio": 0.97
         },
         {
           "prize": 50,
           "originalCount": 135382,
-          "remaining": 53024,
+          "remaining": 52962,
           "richnessRatio": 0.97
         },
         {
           "prize": 25,
           "originalCount": 135382,
-          "remaining": 53134,
+          "remaining": 53071,
           "richnessRatio": 0.97
         },
         {
           "prize": 20,
           "originalCount": 236927,
-          "remaining": 92877,
+          "remaining": 92749,
           "richnessRatio": 0.97
         },
         {
           "prize": 10,
           "originalCount": 812278,
-          "remaining": 324772,
+          "remaining": 324340,
           "richnessRatio": 0.99
         },
         {
           "prize": 5,
           "originalCount": 1015400,
-          "remaining": 419032,
+          "remaining": 418479,
           "richnessRatio": 1.02
         }
       ]
@@ -2989,11 +2989,11 @@
       "ticketPrice": 10,
       "totalTicketsPrinted": 7635950,
       "totalPrizeValueAtLaunch": 50474470,
-      "ticketsRemaining": 2252605,
-      "ticketsRemainingFraction": 0.29499996726013133,
-      "prizesRemainingValue": 14592830,
-      "buyAllCost": 22526050,
-      "buyAllProfit": -7933220,
+      "ticketsRemaining": 2244969,
+      "ticketsRemainingFraction": 0.2939999607121576,
+      "prizesRemainingValue": 14547720,
+      "buyAllCost": 22449690,
+      "buyAllProfit": -7901970,
       "richnessRatio": 0.98,
       "tiers": [
         {
@@ -3023,43 +3023,43 @@
         {
           "prize": 500,
           "originalCount": 1270,
-          "remaining": 369,
+          "remaining": 366,
           "richnessRatio": 0.98
         },
         {
           "prize": 200,
           "originalCount": 12727,
-          "remaining": 3695,
+          "remaining": 3682,
           "richnessRatio": 0.98
         },
         {
           "prize": 100,
           "originalCount": 96977,
-          "remaining": 27945,
+          "remaining": 27858,
           "richnessRatio": 0.98
         },
         {
           "prize": 50,
           "originalCount": 152688,
-          "remaining": 43928,
+          "remaining": 43784,
           "richnessRatio": 0.98
         },
         {
           "prize": 30,
           "originalCount": 343712,
-          "remaining": 99028,
+          "remaining": 98693,
           "richnessRatio": 0.98
         },
         {
           "prize": 20,
           "originalCount": 458090,
-          "remaining": 133055,
+          "remaining": 132650,
           "richnessRatio": 0.98
         },
         {
           "prize": 10,
           "originalCount": 801781,
-          "remaining": 242149,
+          "remaining": 241453,
           "richnessRatio": 1.02
         }
       ]
@@ -3070,18 +3070,18 @@
       "ticketPrice": 20,
       "totalTicketsPrinted": 5134275,
       "totalPrizeValueAtLaunch": 72610120,
-      "ticketsRemaining": 1750788,
-      "ticketsRemainingFraction": 0.3410000438231299,
-      "prizesRemainingValue": 24217100,
-      "buyAllCost": 35015760,
-      "buyAllProfit": -10798660,
+      "ticketsRemaining": 1745653,
+      "ticketsRemainingFraction": 0.339999902615267,
+      "prizesRemainingValue": 24129910,
+      "buyAllCost": 34913060,
+      "buyAllProfit": -10783150,
       "richnessRatio": 0.98,
       "tiers": [
         {
           "prize": 1000000,
           "originalCount": 4,
           "remaining": 1,
-          "richnessRatio": 0.73
+          "richnessRatio": 0.74
         },
         {
           "prize": 100000,
@@ -3092,49 +3092,49 @@
         {
           "prize": 20000,
           "originalCount": 20,
-          "remaining": 8,
-          "richnessRatio": 1.17
+          "remaining": 7,
+          "richnessRatio": 1.03
         },
         {
           "prize": 2000,
           "originalCount": 257,
-          "remaining": 88,
+          "remaining": 87,
           "richnessRatio": 1
         },
         {
           "prize": 500,
           "originalCount": 4299,
-          "remaining": 1436,
+          "remaining": 1428,
           "richnessRatio": 0.98
         },
         {
           "prize": 200,
           "originalCount": 58204,
-          "remaining": 19514,
+          "remaining": 19466,
           "richnessRatio": 0.98
         },
         {
           "prize": 100,
           "originalCount": 128439,
-          "remaining": 43145,
+          "remaining": 43031,
           "richnessRatio": 0.99
         },
         {
           "prize": 50,
           "originalCount": 359514,
-          "remaining": 122364,
+          "remaining": 121999,
           "richnessRatio": 1
         },
         {
           "prize": 40,
           "originalCount": 308053,
-          "remaining": 104987,
+          "remaining": 104692,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 513205,
-          "remaining": 176406,
+          "remaining": 175899,
           "richnessRatio": 1.01
         }
       ]
@@ -3145,11 +3145,11 @@
       "ticketPrice": 2,
       "totalTicketsPrinted": 9121125,
       "totalPrizeValueAtLaunch": 11873994,
-      "ticketsRemaining": 1869831,
-      "ticketsRemainingFraction": 0.20500004111334952,
-      "prizesRemainingValue": 2243925,
-      "buyAllCost": 3739662,
-      "buyAllProfit": -1495737,
+      "ticketsRemaining": 1860709,
+      "ticketsRemainingFraction": 0.20399994518220066,
+      "prizesRemainingValue": 2228830,
+      "buyAllCost": 3721418,
+      "buyAllProfit": -1492588,
       "richnessRatio": 0.92,
       "tiers": [
         {
@@ -3167,49 +3167,49 @@
         {
           "prize": 500,
           "originalCount": 1672,
-          "remaining": 289,
+          "remaining": 286,
           "richnessRatio": 0.84
         },
         {
           "prize": 100,
           "originalCount": 3491,
-          "remaining": 578,
+          "remaining": 575,
           "richnessRatio": 0.81
         },
         {
           "prize": 50,
           "originalCount": 26596,
-          "remaining": 4552,
+          "remaining": 4522,
           "richnessRatio": 0.83
         },
         {
           "prize": 20,
           "originalCount": 91160,
-          "remaining": 15976,
+          "remaining": 15876,
           "richnessRatio": 0.85
         },
         {
           "prize": 15,
           "originalCount": 73037,
-          "remaining": 13167,
+          "remaining": 13060,
           "richnessRatio": 0.88
         },
         {
           "prize": 10,
           "originalCount": 145870,
-          "remaining": 27652,
+          "remaining": 27458,
           "richnessRatio": 0.92
         },
         {
           "prize": 5,
           "originalCount": 583889,
-          "remaining": 114720,
+          "remaining": 113962,
           "richnessRatio": 0.96
         },
         {
           "prize": 2,
           "originalCount": 948597,
-          "remaining": 207940,
+          "remaining": 206710,
           "richnessRatio": 1.07
         }
       ]
@@ -3220,78 +3220,78 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 22347825,
       "totalPrizeValueAtLaunch": 76153000,
-      "ticketsRemaining": 11754956,
-      "ticketsRemainingFraction": 0.5260000022373542,
-      "prizesRemainingValue": 39409015,
-      "buyAllCost": 58774780,
-      "buyAllProfit": -19365765,
-      "richnessRatio": 0.98,
+      "ticketsRemaining": 11687912,
+      "ticketsRemainingFraction": 0.5229999787451352,
+      "prizesRemainingValue": 39241505,
+      "buyAllCost": 58439560,
+      "buyAllProfit": -19198055,
+      "richnessRatio": 0.99,
       "tiers": [
         {
           "prize": 100000,
           "originalCount": 10,
           "remaining": 5,
-          "richnessRatio": 0.95
+          "richnessRatio": 0.96
         },
         {
           "prize": 1000,
           "originalCount": 223,
-          "remaining": 111,
-          "richnessRatio": 0.95
+          "remaining": 110,
+          "richnessRatio": 0.94
         },
         {
           "prize": 500,
           "originalCount": 1683,
-          "remaining": 852,
+          "remaining": 848,
           "richnessRatio": 0.96
         },
         {
           "prize": 200,
           "originalCount": 4468,
-          "remaining": 2278,
+          "remaining": 2275,
           "richnessRatio": 0.97
         },
         {
           "prize": 100,
           "originalCount": 46657,
-          "remaining": 23878,
+          "remaining": 23772,
           "richnessRatio": 0.97
         },
         {
           "prize": 50,
           "originalCount": 223383,
-          "remaining": 114253,
+          "remaining": 113756,
           "richnessRatio": 0.97
         },
         {
           "prize": 25,
           "originalCount": 447083,
-          "remaining": 229132,
-          "richnessRatio": 0.97
+          "remaining": 228109,
+          "richnessRatio": 0.98
         },
         {
           "prize": 20,
           "originalCount": 595900,
-          "remaining": 306084,
+          "remaining": 304691,
           "richnessRatio": 0.98
         },
         {
           "prize": 15,
           "originalCount": 893933,
-          "remaining": 460307,
+          "remaining": 458332,
           "richnessRatio": 0.98
         },
         {
           "prize": 10,
           "originalCount": 893731,
-          "remaining": 463661,
+          "remaining": 461641,
           "richnessRatio": 0.99
         },
         {
           "prize": 5,
           "originalCount": 2383734,
-          "remaining": 1284954,
-          "richnessRatio": 1.02
+          "remaining": 1279914,
+          "richnessRatio": 1.03
         }
       ]
     },
@@ -3301,11 +3301,11 @@
       "ticketPrice": 3,
       "totalTicketsPrinted": 30598275,
       "totalPrizeValueAtLaunch": 60579890,
-      "ticketsRemaining": 29251951,
-      "ticketsRemainingFraction": 0.956000003268158,
-      "prizesRemainingValue": 57835424,
-      "buyAllCost": 87755853,
-      "buyAllProfit": -29920429,
+      "ticketsRemaining": 29190754,
+      "ticketsRemainingFraction": 0.9539999885614466,
+      "prizesRemainingValue": 57738734,
+      "buyAllCost": 87572262,
+      "buyAllProfit": -29833528,
       "richnessRatio": 1,
       "tiers": [
         {
@@ -3317,79 +3317,79 @@
         {
           "prize": 3000,
           "originalCount": 204,
-          "remaining": 197,
+          "remaining": 196,
           "richnessRatio": 1.01
         },
         {
           "prize": 250,
           "originalCount": 4581,
-          "remaining": 4383,
+          "remaining": 4380,
           "richnessRatio": 1
         },
         {
           "prize": 80,
           "originalCount": 14293,
-          "remaining": 13610,
+          "remaining": 13588,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 30598,
-          "remaining": 29186,
+          "remaining": 29140,
           "richnessRatio": 1
         },
         {
           "prize": 33,
           "originalCount": 97792,
-          "remaining": 93265,
+          "remaining": 93098,
           "richnessRatio": 1
         },
         {
           "prize": 30,
           "originalCount": 204036,
-          "remaining": 194722,
+          "remaining": 194371,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 204105,
-          "remaining": 194765,
+          "remaining": 194447,
           "richnessRatio": 1
         },
         {
           "prize": 18,
           "originalCount": 306200,
-          "remaining": 291989,
+          "remaining": 291481,
           "richnessRatio": 1
         },
         {
           "prize": 15,
           "originalCount": 611532,
-          "remaining": 583363,
+          "remaining": 582394,
           "richnessRatio": 1
         },
         {
           "prize": 10,
           "originalCount": 611614,
-          "remaining": 584058,
+          "remaining": 583083,
           "richnessRatio": 1
         },
         {
           "prize": 8,
           "originalCount": 816038,
-          "remaining": 779366,
+          "remaining": 778055,
           "richnessRatio": 1
         },
         {
           "prize": 5,
           "originalCount": 1224398,
-          "remaining": 1170496,
+          "remaining": 1168563,
           "richnessRatio": 1
         },
         {
           "prize": 3,
           "originalCount": 2855990,
-          "remaining": 2733878,
+          "remaining": 2729579,
           "richnessRatio": 1
         }
       ]
@@ -3400,11 +3400,11 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 61191675,
       "totalPrizeValueAtLaunch": 207970745,
-      "ticketsRemaining": 45832565,
-      "ticketsRemainingFraction": 0.7490000069453893,
-      "prizesRemainingValue": 155222795,
-      "buyAllCost": 229162825,
-      "buyAllProfit": -73940030,
+      "ticketsRemaining": 45710181,
+      "ticketsRemainingFraction": 0.7469999963230293,
+      "prizesRemainingValue": 154803770,
+      "buyAllCost": 228550905,
+      "buyAllProfit": -73747135,
       "richnessRatio": 1,
       "tiers": [
         {
@@ -3416,55 +3416,55 @@
         {
           "prize": 5000,
           "originalCount": 153,
-          "remaining": 117,
-          "richnessRatio": 1.02
+          "remaining": 116,
+          "richnessRatio": 1.01
         },
         {
           "prize": 500,
           "originalCount": 6077,
-          "remaining": 4515,
+          "remaining": 4500,
           "richnessRatio": 0.99
         },
         {
           "prize": 200,
           "originalCount": 41781,
-          "remaining": 30869,
+          "remaining": 30765,
           "richnessRatio": 0.99
         },
         {
           "prize": 100,
           "originalCount": 255538,
-          "remaining": 189432,
+          "remaining": 188896,
           "richnessRatio": 0.99
         },
         {
           "prize": 50,
           "originalCount": 815889,
-          "remaining": 605329,
+          "remaining": 603657,
           "richnessRatio": 0.99
         },
         {
           "prize": 20,
           "originalCount": 815889,
-          "remaining": 606236,
+          "remaining": 604622,
           "richnessRatio": 0.99
         },
         {
           "prize": 15,
           "originalCount": 815889,
-          "remaining": 607205,
+          "remaining": 605538,
           "richnessRatio": 0.99
         },
         {
           "prize": 10,
           "originalCount": 6119173,
-          "remaining": 4568861,
+          "remaining": 4556820,
           "richnessRatio": 1
         },
         {
           "prize": 5,
           "originalCount": 7342990,
-          "remaining": 5535088,
+          "remaining": 5520922,
           "richnessRatio": 1.01
         }
       ]
@@ -3477,10 +3477,10 @@
       "totalPrizeValueAtLaunch": 24491595,
       "ticketsRemaining": 3109907,
       "ticketsRemainingFraction": 0.4290000275892512,
-      "prizesRemainingValue": 10354065,
+      "prizesRemainingValue": 10338005,
       "buyAllCost": 15549535,
-      "buyAllProfit": -5195470,
-      "richnessRatio": 0.99,
+      "buyAllProfit": -5211530,
+      "richnessRatio": 0.98,
       "tiers": [
         {
           "prize": 100000,
@@ -3497,49 +3497,49 @@
         {
           "prize": 500,
           "originalCount": 2180,
-          "remaining": 918,
+          "remaining": 916,
           "richnessRatio": 0.98
         },
         {
           "prize": 250,
           "originalCount": 7662,
-          "remaining": 3167,
+          "remaining": 3164,
           "richnessRatio": 0.96
         },
         {
           "prize": 100,
           "originalCount": 16162,
-          "remaining": 6683,
+          "remaining": 6672,
           "richnessRatio": 0.96
         },
         {
           "prize": 50,
           "originalCount": 42280,
-          "remaining": 17479,
+          "remaining": 17453,
           "richnessRatio": 0.96
         },
         {
           "prize": 20,
           "originalCount": 309310,
-          "remaining": 130611,
+          "remaining": 130409,
           "richnessRatio": 0.98
         },
         {
           "prize": 15,
           "originalCount": 270733,
-          "remaining": 114541,
-          "richnessRatio": 0.99
+          "remaining": 114340,
+          "richnessRatio": 0.98
         },
         {
           "prize": 10,
           "originalCount": 347844,
-          "remaining": 148042,
+          "remaining": 147798,
           "richnessRatio": 0.99
         },
         {
           "prize": 5,
           "originalCount": 695852,
-          "remaining": 305062,
+          "remaining": 304579,
           "richnessRatio": 1.02
         }
       ]
@@ -3550,71 +3550,71 @@
       "ticketPrice": 10,
       "totalTicketsPrinted": 8195900,
       "totalPrizeValueAtLaunch": 57346370,
-      "ticketsRemaining": 7130433,
-      "ticketsRemainingFraction": 0.87,
-      "prizesRemainingValue": 49987320,
-      "buyAllCost": 71304330,
-      "buyAllProfit": -21317010,
+      "ticketsRemaining": 7089454,
+      "ticketsRemainingFraction": 0.8650000610061128,
+      "prizesRemainingValue": 49664540,
+      "buyAllCost": 70894540,
+      "buyAllProfit": -21230000,
       "richnessRatio": 1,
       "tiers": [
         {
           "prize": 250000,
           "originalCount": 4,
           "remaining": 4,
-          "richnessRatio": 1.15
+          "richnessRatio": 1.16
         },
         {
           "prize": 5000,
           "originalCount": 10,
-          "remaining": 7,
-          "richnessRatio": 0.8
+          "remaining": 5,
+          "richnessRatio": 0.58
         },
         {
           "prize": 1000,
           "originalCount": 25,
-          "remaining": 23,
-          "richnessRatio": 1.06
+          "remaining": 22,
+          "richnessRatio": 1.02
         },
         {
           "prize": 500,
           "originalCount": 3412,
-          "remaining": 2988,
+          "remaining": 2968,
           "richnessRatio": 1.01
         },
         {
           "prize": 200,
           "originalCount": 22863,
-          "remaining": 19917,
+          "remaining": 19788,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 81935,
-          "remaining": 71092,
+          "remaining": 70659,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 245895,
-          "remaining": 213446,
+          "remaining": 212093,
           "richnessRatio": 1
         },
         {
           "prize": 30,
           "originalCount": 327851,
-          "remaining": 284895,
+          "remaining": 283043,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 532628,
-          "remaining": 462851,
+          "remaining": 459899,
           "richnessRatio": 1
         },
         {
           "prize": 10,
           "originalCount": 901643,
-          "remaining": 786655,
+          "remaining": 781612,
           "richnessRatio": 1
         }
       ]
@@ -3625,30 +3625,30 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 5092500,
       "totalPrizeValueAtLaunch": 17330405,
-      "ticketsRemaining": 687488,
-      "ticketsRemainingFraction": 0.13500009818360334,
-      "prizesRemainingValue": 2190580,
-      "buyAllCost": 3437440,
-      "buyAllProfit": -1246860,
+      "ticketsRemaining": 682395,
+      "ticketsRemainingFraction": 0.134,
+      "prizesRemainingValue": 2175865,
+      "buyAllCost": 3411975,
+      "buyAllProfit": -1236110,
       "richnessRatio": 0.94,
       "tiers": [
         {
           "prize": 100000,
           "originalCount": 5,
           "remaining": 1,
-          "richnessRatio": 1.48
+          "richnessRatio": 1.49
         },
         {
           "prize": 5000,
           "originalCount": 5,
           "remaining": 2,
-          "richnessRatio": 2.96
+          "richnessRatio": 2.99
         },
         {
           "prize": 1000,
           "originalCount": 15,
-          "remaining": 3,
-          "richnessRatio": 1.48
+          "remaining": 1,
+          "richnessRatio": 0.5
         },
         {
           "prize": 500,
@@ -3659,50 +3659,50 @@
         {
           "prize": 200,
           "originalCount": 2132,
-          "remaining": 218,
+          "remaining": 217,
           "richnessRatio": 0.76
         },
         {
           "prize": 100,
           "originalCount": 10641,
-          "remaining": 1240,
+          "remaining": 1232,
           "richnessRatio": 0.86
         },
         {
           "prize": 50,
           "originalCount": 44878,
-          "remaining": 4638,
-          "richnessRatio": 0.77
+          "remaining": 4599,
+          "richnessRatio": 0.76
         },
         {
           "prize": 25,
           "originalCount": 67994,
-          "remaining": 8150,
+          "remaining": 8098,
           "richnessRatio": 0.89
         },
         {
           "prize": 20,
           "originalCount": 169676,
-          "remaining": 20315,
+          "remaining": 20182,
           "richnessRatio": 0.89
         },
         {
           "prize": 15,
           "originalCount": 113123,
-          "remaining": 13958,
-          "richnessRatio": 0.91
+          "remaining": 13872,
+          "richnessRatio": 0.92
         },
         {
           "prize": 10,
           "originalCount": 339575,
-          "remaining": 43415,
+          "remaining": 43158,
           "richnessRatio": 0.95
         },
         {
           "prize": 5,
           "originalCount": 509108,
-          "remaining": 77302,
-          "richnessRatio": 1.12
+          "remaining": 76913,
+          "richnessRatio": 1.13
         }
       ]
     },
@@ -3712,77 +3712,77 @@
       "ticketPrice": 10,
       "totalTicketsPrinted": 30589600,
       "totalPrizeValueAtLaunch": 214297380,
-      "ticketsRemaining": 28601276,
-      "ticketsRemainingFraction": 0.935,
-      "prizesRemainingValue": 200333265,
-      "buyAllCost": 286012760,
-      "buyAllProfit": -85679495,
+      "ticketsRemaining": 28540097,
+      "ticketsRemainingFraction": 0.9330000065381698,
+      "prizesRemainingValue": 199650480,
+      "buyAllCost": 285400970,
+      "buyAllProfit": -85750490,
       "richnessRatio": 1,
       "tiers": [
         {
           "prize": 250000,
           "originalCount": 10,
-          "remaining": 10,
-          "richnessRatio": 1.07
+          "remaining": 9,
+          "richnessRatio": 0.96
         },
         {
           "prize": 5000,
           "originalCount": 143,
-          "remaining": 138,
-          "richnessRatio": 1.03
+          "remaining": 136,
+          "richnessRatio": 1.02
         },
         {
           "prize": 1000,
           "originalCount": 1522,
-          "remaining": 1444,
+          "remaining": 1434,
           "richnessRatio": 1.01
         },
         {
           "prize": 500,
           "originalCount": 5655,
-          "remaining": 5252,
+          "remaining": 5242,
           "richnessRatio": 0.99
         },
         {
           "prize": 200,
           "originalCount": 67611,
-          "remaining": 63066,
+          "remaining": 62925,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 310858,
-          "remaining": 290161,
+          "remaining": 289576,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 611792,
-          "remaining": 571074,
+          "remaining": 569850,
           "richnessRatio": 1
         },
         {
           "prize": 30,
           "originalCount": 1835376,
-          "remaining": 1713191,
+          "remaining": 1709541,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 1223584,
-          "remaining": 1142820,
+          "remaining": 1140395,
           "richnessRatio": 1
         },
         {
           "prize": 15,
           "originalCount": 1223642,
-          "remaining": 1143821,
+          "remaining": 1141422,
           "richnessRatio": 1
         },
         {
           "prize": 10,
           "originalCount": 3364769,
-          "remaining": 3148082,
+          "remaining": 3141492,
           "richnessRatio": 1
         }
       ]
@@ -3793,59 +3793,59 @@
       "ticketPrice": 20,
       "totalTicketsPrinted": 6089625,
       "totalPrizeValueAtLaunch": 91395250,
-      "ticketsRemaining": 5468483,
-      "ticketsRemainingFraction": 0.8979999589465689,
-      "prizesRemainingValue": 82385580,
-      "buyAllCost": 109369660,
-      "buyAllProfit": -26984080,
+      "ticketsRemaining": 5431946,
+      "ticketsRemainingFraction": 0.8920000821068621,
+      "prizesRemainingValue": 81924950,
+      "buyAllCost": 108638920,
+      "buyAllProfit": -26713970,
       "richnessRatio": 1,
       "tiers": [
         {
           "prize": 1000000,
           "originalCount": 4,
           "remaining": 4,
-          "richnessRatio": 1.11
+          "richnessRatio": 1.12
         },
         {
           "prize": 10000,
           "originalCount": 16,
-          "remaining": 16,
-          "richnessRatio": 1.11
+          "remaining": 15,
+          "richnessRatio": 1.05
         },
         {
           "prize": 1000,
           "originalCount": 203,
           "remaining": 188,
-          "richnessRatio": 1.03
+          "richnessRatio": 1.04
         },
         {
           "prize": 500,
           "originalCount": 5071,
-          "remaining": 4522,
+          "remaining": 4496,
           "richnessRatio": 0.99
         },
         {
           "prize": 200,
           "originalCount": 81449,
-          "remaining": 73142,
+          "remaining": 72708,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 304631,
-          "remaining": 272669,
+          "remaining": 271078,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 486927,
-          "remaining": 436726,
+          "remaining": 434241,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 669875,
-          "remaining": 602249,
+          "remaining": 598875,
           "richnessRatio": 1
         }
       ]
@@ -3856,11 +3856,11 @@
       "ticketPrice": 20,
       "totalTicketsPrinted": 14800925,
       "totalPrizeValueAtLaunch": 222159710,
-      "ticketsRemaining": 9887018,
-      "ticketsRemainingFraction": 0.6680000067563345,
-      "prizesRemainingValue": 148044960,
-      "buyAllCost": 197740360,
-      "buyAllProfit": -49695400,
+      "ticketsRemaining": 9842615,
+      "ticketsRemainingFraction": 0.6649999915545819,
+      "prizesRemainingValue": 147553770,
+      "buyAllCost": 196852300,
+      "buyAllProfit": -49298530,
       "richnessRatio": 1,
       "tiers": [
         {
@@ -3878,50 +3878,50 @@
         {
           "prize": 2000,
           "originalCount": 256,
-          "remaining": 186,
-          "richnessRatio": 1.09
+          "remaining": 183,
+          "richnessRatio": 1.07
         },
         {
           "prize": 500,
           "originalCount": 10476,
-          "remaining": 6959,
+          "remaining": 6928,
           "richnessRatio": 0.99
         },
         {
           "prize": 200,
           "originalCount": 123293,
-          "remaining": 82061,
+          "remaining": 81828,
           "richnessRatio": 1
         },
         {
           "prize": 150,
           "originalCount": 64749,
-          "remaining": 43169,
+          "remaining": 43026,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 690781,
-          "remaining": 459442,
+          "remaining": 457832,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 788958,
-          "remaining": 524375,
-          "richnessRatio": 0.99
+          "remaining": 522587,
+          "richnessRatio": 1
         },
         {
           "prize": 40,
           "originalCount": 690950,
-          "remaining": 459641,
+          "remaining": 458108,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 1973738,
-          "remaining": 1323866,
-          "richnessRatio": 1
+          "remaining": 1319370,
+          "richnessRatio": 1.01
         }
       ]
     },
@@ -3931,11 +3931,11 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 9908250,
       "totalPrizeValueAtLaunch": 29805320,
-      "ticketsRemaining": 6450271,
-      "ticketsRemainingFraction": 0.651000025231499,
-      "prizesRemainingValue": 19443560,
-      "buyAllCost": 32251355,
-      "buyAllProfit": -12807795,
+      "ticketsRemaining": 6440363,
+      "ticketsRemainingFraction": 0.650000050462998,
+      "prizesRemainingValue": 19398545,
+      "buyAllCost": 32201815,
+      "buyAllProfit": -12803270,
       "richnessRatio": 1,
       "tiers": [
         {
@@ -3947,8 +3947,8 @@
         {
           "prize": 5000,
           "originalCount": 12,
-          "remaining": 9,
-          "richnessRatio": 1.15
+          "remaining": 8,
+          "richnessRatio": 1.03
         },
         {
           "prize": 500,
@@ -3959,37 +3959,37 @@
         {
           "prize": 100,
           "originalCount": 6632,
-          "remaining": 4242,
+          "remaining": 4227,
           "richnessRatio": 0.98
         },
         {
           "prize": 50,
           "originalCount": 68821,
-          "remaining": 43925,
+          "remaining": 43831,
           "richnessRatio": 0.98
         },
         {
           "prize": 20,
           "originalCount": 396370,
-          "remaining": 255636,
+          "remaining": 255111,
           "richnessRatio": 0.99
         },
         {
           "prize": 15,
           "originalCount": 396330,
-          "remaining": 255937,
+          "remaining": 255397,
           "richnessRatio": 0.99
         },
         {
           "prize": 10,
           "originalCount": 506378,
-          "remaining": 328597,
+          "remaining": 327895,
           "richnessRatio": 1
         },
         {
           "prize": 5,
           "originalCount": 1232988,
-          "remaining": 810173,
+          "remaining": 808534,
           "richnessRatio": 1.01
         }
       ]
@@ -4000,11 +4000,11 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 5472750,
       "totalPrizeValueAtLaunch": 17674350,
-      "ticketsRemaining": 2884139,
-      "ticketsRemainingFraction": 0.5269999543191266,
-      "prizesRemainingValue": 9201940,
-      "buyAllCost": 14420695,
-      "buyAllProfit": -5218755,
+      "ticketsRemaining": 2878667,
+      "ticketsRemainingFraction": 0.5260000913617469,
+      "prizesRemainingValue": 9173565,
+      "buyAllCost": 14393335,
+      "buyAllProfit": -5219770,
       "richnessRatio": 0.99,
       "tiers": [
         {
@@ -4022,38 +4022,38 @@
         {
           "prize": 500,
           "originalCount": 1159,
-          "remaining": 591,
-          "richnessRatio": 0.97
+          "remaining": 587,
+          "richnessRatio": 0.96
         },
         {
           "prize": 100,
           "originalCount": 20954,
-          "remaining": 10672,
+          "remaining": 10645,
           "richnessRatio": 0.97
         },
         {
           "prize": 50,
           "originalCount": 42891,
-          "remaining": 22079,
+          "remaining": 22013,
           "richnessRatio": 0.98
         },
         {
           "prize": 20,
           "originalCount": 145940,
-          "remaining": 75479,
+          "remaining": 75236,
           "richnessRatio": 0.98
         },
         {
           "prize": 10,
           "originalCount": 656742,
-          "remaining": 344443,
-          "richnessRatio": 1
+          "remaining": 343363,
+          "richnessRatio": 0.99
         },
         {
           "prize": 5,
           "originalCount": 583736,
-          "remaining": 312256,
-          "richnessRatio": 1.02
+          "remaining": 311313,
+          "richnessRatio": 1.01
         }
       ]
     },
@@ -4063,11 +4063,11 @@
       "ticketPrice": 2,
       "totalTicketsPrinted": 24413750,
       "totalPrizeValueAtLaunch": 31748586,
-      "ticketsRemaining": 17992934,
-      "ticketsRemainingFraction": 0.7370000102401311,
-      "prizesRemainingValue": 23211086,
-      "buyAllCost": 35985868,
-      "buyAllProfit": -12774782,
+      "ticketsRemaining": 17944106,
+      "ticketsRemainingFraction": 0.7349999897598689,
+      "prizesRemainingValue": 23139911,
+      "buyAllCost": 35888212,
+      "buyAllProfit": -12748301,
       "richnessRatio": 0.99,
       "tiers": [
         {
@@ -4085,67 +4085,67 @@
         {
           "prize": 1000,
           "originalCount": 93,
-          "remaining": 71,
-          "richnessRatio": 1.04
+          "remaining": 70,
+          "richnessRatio": 1.02
         },
         {
           "prize": 500,
           "originalCount": 934,
-          "remaining": 682,
+          "remaining": 679,
           "richnessRatio": 0.99
         },
         {
           "prize": 200,
           "originalCount": 10172,
-          "remaining": 7332,
+          "remaining": 7311,
           "richnessRatio": 0.98
         },
         {
           "prize": 50,
           "originalCount": 91610,
-          "remaining": 65987,
+          "remaining": 65757,
           "richnessRatio": 0.98
         },
         {
           "prize": 20,
           "originalCount": 195310,
-          "remaining": 141630,
+          "remaining": 141201,
           "richnessRatio": 0.98
         },
         {
           "prize": 15,
           "originalCount": 195310,
-          "remaining": 141305,
+          "remaining": 140861,
           "richnessRatio": 0.98
         },
         {
           "prize": 10,
           "originalCount": 488243,
-          "remaining": 356889,
+          "remaining": 355806,
           "richnessRatio": 0.99
         },
         {
           "prize": 8,
           "originalCount": 97622,
-          "remaining": 71456,
+          "remaining": 71243,
           "richnessRatio": 0.99
         },
         {
           "prize": 5,
           "originalCount": 293062,
-          "remaining": 214821,
+          "remaining": 214186,
           "richnessRatio": 0.99
         },
         {
           "prize": 4,
           "originalCount": 1367170,
-          "remaining": 1006394,
+          "remaining": 1003478,
           "richnessRatio": 1
         },
         {
           "prize": 2,
           "originalCount": 2343720,
-          "remaining": 1741971,
+          "remaining": 1736790,
           "richnessRatio": 1.01
         }
       ]
@@ -4156,11 +4156,11 @@
       "ticketPrice": 50,
       "totalTicketsPrinted": 8199300,
       "totalPrizeValueAtLaunch": 319645550,
-      "ticketsRemaining": 7756538,
-      "ticketsRemainingFraction": 0.9460000243923262,
-      "prizesRemainingValue": 303171100,
-      "buyAllCost": 387826900,
-      "buyAllProfit": -84655800,
+      "ticketsRemaining": 7731940,
+      "ticketsRemainingFraction": 0.9430000121961631,
+      "prizesRemainingValue": 302283800,
+      "buyAllCost": 386597000,
+      "buyAllProfit": -84313200,
       "richnessRatio": 1,
       "tiers": [
         {
@@ -4184,61 +4184,61 @@
         {
           "prize": 5000,
           "originalCount": 479,
-          "remaining": 456,
+          "remaining": 454,
           "richnessRatio": 1.01
         },
         {
           "prize": 1000,
           "originalCount": 1724,
-          "remaining": 1659,
+          "remaining": 1651,
           "richnessRatio": 1.02
         },
         {
           "prize": 500,
           "originalCount": 40939,
-          "remaining": 38759,
+          "remaining": 38645,
           "richnessRatio": 1
         },
         {
           "prize": 300,
           "originalCount": 51346,
-          "remaining": 48583,
+          "remaining": 48428,
           "richnessRatio": 1
         },
         {
           "prize": 250,
           "originalCount": 205019,
-          "remaining": 194014,
+          "remaining": 193449,
           "richnessRatio": 1
         },
         {
           "prize": 200,
           "originalCount": 204907,
-          "remaining": 193946,
+          "remaining": 193355,
           "richnessRatio": 1
         },
         {
           "prize": 150,
           "originalCount": 409965,
-          "remaining": 387757,
+          "remaining": 386578,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 409886,
-          "remaining": 387607,
+          "remaining": 386374,
           "richnessRatio": 1
         },
         {
           "prize": 75,
           "originalCount": 410044,
-          "remaining": 388036,
+          "remaining": 386862,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 820009,
-          "remaining": 775961,
+          "remaining": 773598,
           "richnessRatio": 1
         }
       ]
@@ -4249,11 +4249,11 @@
       "ticketPrice": 20,
       "totalTicketsPrinted": 25701775,
       "totalPrizeValueAtLaunch": 385370190,
-      "ticketsRemaining": 19764665,
-      "ticketsRemainingFraction": 0.7690000009726955,
-      "prizesRemainingValue": 296686980,
-      "buyAllCost": 395293300,
-      "buyAllProfit": -98606320,
+      "ticketsRemaining": 19713261,
+      "ticketsRemainingFraction": 0.7669999834641771,
+      "prizesRemainingValue": 295866440,
+      "buyAllCost": 394265220,
+      "buyAllProfit": -98398780,
       "richnessRatio": 1,
       "tiers": [
         {
@@ -4271,67 +4271,67 @@
         {
           "prize": 5000,
           "originalCount": 343,
-          "remaining": 283,
-          "richnessRatio": 1.07
+          "remaining": 280,
+          "richnessRatio": 1.06
         },
         {
           "prize": 1000,
           "originalCount": 2581,
-          "remaining": 2044,
-          "richnessRatio": 1.03
+          "remaining": 2027,
+          "richnessRatio": 1.02
         },
         {
           "prize": 500,
           "originalCount": 12035,
-          "remaining": 9253,
+          "remaining": 9217,
           "richnessRatio": 1
         },
         {
           "prize": 250,
           "originalCount": 66748,
-          "remaining": 51218,
+          "remaining": 51064,
           "richnessRatio": 1
         },
         {
           "prize": 200,
           "originalCount": 185051,
-          "remaining": 142236,
+          "remaining": 141842,
           "richnessRatio": 1
         },
         {
           "prize": 150,
           "originalCount": 205886,
-          "remaining": 158072,
+          "remaining": 157629,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 919945,
-          "remaining": 706718,
+          "remaining": 704793,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 1028071,
-          "remaining": 789274,
+          "remaining": 787085,
           "richnessRatio": 1
         },
         {
           "prize": 40,
           "originalCount": 514059,
-          "remaining": 394575,
+          "remaining": 393469,
           "richnessRatio": 1
         },
         {
           "prize": 30,
           "originalCount": 1799106,
-          "remaining": 1382754,
+          "remaining": 1378994,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 3084150,
-          "remaining": 2373893,
+          "remaining": 2367503,
           "richnessRatio": 1
         }
       ]
@@ -4342,18 +4342,18 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 11207850,
       "totalPrizeValueAtLaunch": 38103755,
-      "ticketsRemaining": 5716004,
-      "ticketsRemainingFraction": 0.5100000446115892,
-      "prizesRemainingValue": 19318485,
-      "buyAllCost": 28580020,
-      "buyAllProfit": -9261535,
+      "ticketsRemaining": 5693588,
+      "ticketsRemainingFraction": 0.5080000178446357,
+      "prizesRemainingValue": 19212820,
+      "buyAllCost": 28467940,
+      "buyAllProfit": -9255120,
       "richnessRatio": 0.99,
       "tiers": [
         {
           "prize": 200000,
           "originalCount": 4,
           "remaining": 3,
-          "richnessRatio": 1.47
+          "richnessRatio": 1.48
         },
         {
           "prize": 5000,
@@ -4364,55 +4364,55 @@
         {
           "prize": 1000,
           "originalCount": 102,
-          "remaining": 55,
-          "richnessRatio": 1.06
+          "remaining": 54,
+          "richnessRatio": 1.04
         },
         {
           "prize": 500,
           "originalCount": 1424,
-          "remaining": 699,
+          "remaining": 692,
           "richnessRatio": 0.96
         },
         {
           "prize": 200,
           "originalCount": 2912,
-          "remaining": 1444,
+          "remaining": 1437,
           "richnessRatio": 0.97
         },
         {
           "prize": 100,
           "originalCount": 27941,
-          "remaining": 13808,
+          "remaining": 13709,
           "richnessRatio": 0.97
         },
         {
           "prize": 50,
           "originalCount": 149438,
-          "remaining": 73708,
+          "remaining": 73293,
           "richnessRatio": 0.97
         },
         {
           "prize": 25,
           "originalCount": 149400,
-          "remaining": 74058,
+          "remaining": 73639,
           "richnessRatio": 0.97
         },
         {
           "prize": 20,
           "originalCount": 448352,
-          "remaining": 223117,
-          "richnessRatio": 0.98
+          "remaining": 221909,
+          "richnessRatio": 0.97
         },
         {
           "prize": 10,
           "originalCount": 709807,
-          "remaining": 360084,
+          "remaining": 358165,
           "richnessRatio": 0.99
         },
         {
           "prize": 5,
           "originalCount": 1158249,
-          "remaining": 603871,
+          "remaining": 600813,
           "richnessRatio": 1.02
         }
       ]
@@ -4423,11 +4423,11 @@
       "ticketPrice": 10,
       "totalTicketsPrinted": 8109400,
       "totalPrizeValueAtLaunch": 56761320,
-      "ticketsRemaining": 4143903,
-      "ticketsRemainingFraction": 0.5109999506745259,
-      "prizesRemainingValue": 28791940,
-      "buyAllCost": 41439030,
-      "buyAllProfit": -12647090,
+      "ticketsRemaining": 4119575,
+      "ticketsRemainingFraction": 0.5079999753372629,
+      "prizesRemainingValue": 28639700,
+      "buyAllCost": 41195750,
+      "buyAllProfit": -12556050,
       "richnessRatio": 0.99,
       "tiers": [
         {
@@ -4445,49 +4445,49 @@
         {
           "prize": 1000,
           "originalCount": 206,
-          "remaining": 114,
-          "richnessRatio": 1.08
+          "remaining": 112,
+          "richnessRatio": 1.07
         },
         {
           "prize": 500,
           "originalCount": 1701,
-          "remaining": 879,
+          "remaining": 870,
           "richnessRatio": 1.01
         },
         {
           "prize": 200,
           "originalCount": 16196,
-          "remaining": 8135,
+          "remaining": 8098,
           "richnessRatio": 0.98
         },
         {
           "prize": 100,
           "originalCount": 73862,
-          "remaining": 37240,
+          "remaining": 37025,
           "richnessRatio": 0.99
         },
         {
           "prize": 50,
           "originalCount": 202658,
-          "remaining": 101745,
+          "remaining": 101197,
           "richnessRatio": 0.98
         },
         {
           "prize": 30,
           "originalCount": 446069,
-          "remaining": 225236,
+          "remaining": 224002,
           "richnessRatio": 0.99
         },
         {
           "prize": 20,
           "originalCount": 567753,
-          "remaining": 289994,
+          "remaining": 288516,
           "richnessRatio": 1
         },
         {
           "prize": 10,
           "originalCount": 810939,
-          "remaining": 419323,
+          "remaining": 417037,
           "richnessRatio": 1.01
         }
       ]
@@ -4498,65 +4498,65 @@
       "ticketPrice": 20,
       "totalTicketsPrinted": 6111975,
       "totalPrizeValueAtLaunch": 91623660,
-      "ticketsRemaining": 3508274,
-      "ticketsRemainingFraction": 0.5740000572646321,
-      "prizesRemainingValue": 52147740,
-      "buyAllCost": 70165480,
-      "buyAllProfit": -18017740,
+      "ticketsRemaining": 3489938,
+      "ticketsRemainingFraction": 0.5710000449936395,
+      "prizesRemainingValue": 51898950,
+      "buyAllCost": 69798760,
+      "buyAllProfit": -17899810,
       "richnessRatio": 0.99,
       "tiers": [
         {
           "prize": 1000000,
           "originalCount": 4,
           "remaining": 2,
-          "richnessRatio": 0.87
+          "richnessRatio": 0.88
         },
         {
           "prize": 25000,
           "originalCount": 12,
           "remaining": 6,
-          "richnessRatio": 0.87
+          "richnessRatio": 0.88
         },
         {
           "prize": 1000,
           "originalCount": 253,
-          "remaining": 154,
+          "remaining": 153,
           "richnessRatio": 1.06
         },
         {
           "prize": 500,
           "originalCount": 3823,
-          "remaining": 2159,
+          "remaining": 2147,
           "richnessRatio": 0.98
         },
         {
           "prize": 200,
           "originalCount": 62124,
-          "remaining": 35597,
+          "remaining": 35435,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 244479,
-          "remaining": 139426,
+          "remaining": 138661,
           "richnessRatio": 0.99
         },
         {
           "prize": 50,
           "originalCount": 305730,
-          "remaining": 175198,
+          "remaining": 174385,
           "richnessRatio": 1
         },
         {
           "prize": 40,
           "originalCount": 488770,
-          "remaining": 279804,
+          "remaining": 278454,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 672458,
-          "remaining": 387509,
+          "remaining": 385597,
           "richnessRatio": 1
         }
       ]
@@ -4567,11 +4567,11 @@
       "ticketPrice": 50,
       "totalTicketsPrinted": 4610380,
       "totalPrizeValueAtLaunch": 179779250,
-      "ticketsRemaining": 3029020,
-      "ticketsRemainingFraction": 0.6570000737466326,
-      "prizesRemainingValue": 116543800,
-      "buyAllCost": 151451000,
-      "buyAllProfit": -34907200,
+      "ticketsRemaining": 3019799,
+      "ticketsRemainingFraction": 0.655000021690186,
+      "prizesRemainingValue": 116077400,
+      "buyAllCost": 150989950,
+      "buyAllProfit": -34912550,
       "richnessRatio": 0.99,
       "tiers": [
         {
@@ -4584,7 +4584,7 @@
           "prize": 50000,
           "originalCount": 12,
           "remaining": 8,
-          "richnessRatio": 1.01
+          "richnessRatio": 1.02
         },
         {
           "prize": 5000,
@@ -4595,43 +4595,43 @@
         {
           "prize": 1000,
           "originalCount": 307,
-          "remaining": 208,
-          "richnessRatio": 1.03
+          "remaining": 203,
+          "richnessRatio": 1.01
         },
         {
           "prize": 500,
           "originalCount": 38372,
-          "remaining": 25190,
+          "remaining": 25067,
           "richnessRatio": 1
         },
         {
           "prize": 350,
           "originalCount": 42572,
-          "remaining": 27917,
+          "remaining": 27802,
           "richnessRatio": 1
         },
         {
           "prize": 250,
           "originalCount": 65464,
-          "remaining": 43065,
+          "remaining": 42894,
           "richnessRatio": 1
         },
         {
           "prize": 150,
           "originalCount": 345854,
-          "remaining": 226658,
+          "remaining": 225713,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 403314,
-          "remaining": 265214,
+          "remaining": 264134,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 518611,
-          "remaining": 341670,
+          "remaining": 340327,
           "richnessRatio": 1
         }
       ]
@@ -4642,11 +4642,11 @@
       "ticketPrice": 2,
       "totalTicketsPrinted": 9287750,
       "totalPrizeValueAtLaunch": 12084930,
-      "ticketsRemaining": 5897721,
-      "ticketsRemainingFraction": 0.6349999730828242,
-      "prizesRemainingValue": 7535006,
-      "buyAllCost": 11795442,
-      "buyAllProfit": -4260436,
+      "ticketsRemaining": 5879146,
+      "ticketsRemainingFraction": 0.6330000269171758,
+      "prizesRemainingValue": 7507153,
+      "buyAllCost": 11758292,
+      "buyAllProfit": -4251139,
       "richnessRatio": 0.98,
       "tiers": [
         {
@@ -4664,49 +4664,49 @@
         {
           "prize": 100,
           "originalCount": 3710,
-          "remaining": 2256,
+          "remaining": 2249,
           "richnessRatio": 0.96
         },
         {
           "prize": 50,
           "originalCount": 11871,
-          "remaining": 7310,
+          "remaining": 7277,
           "richnessRatio": 0.97
         },
         {
           "prize": 30,
           "originalCount": 12444,
-          "remaining": 7674,
+          "remaining": 7645,
           "richnessRatio": 0.97
         },
         {
           "prize": 20,
           "originalCount": 160970,
-          "remaining": 99050,
+          "remaining": 98658,
           "richnessRatio": 0.97
         },
         {
           "prize": 10,
           "originalCount": 210500,
-          "remaining": 130611,
+          "remaining": 130137,
           "richnessRatio": 0.98
         },
         {
           "prize": 5,
           "originalCount": 396706,
-          "remaining": 249635,
+          "remaining": 248654,
           "richnessRatio": 0.99
         },
         {
           "prize": 3,
           "originalCount": 495056,
-          "remaining": 316201,
+          "remaining": 315147,
           "richnessRatio": 1.01
         },
         {
           "prize": 2,
           "originalCount": 878981,
-          "remaining": 565399,
+          "remaining": 563406,
           "richnessRatio": 1.01
         }
       ]
@@ -4717,11 +4717,11 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 5131500,
       "totalPrizeValueAtLaunch": 17456100,
-      "ticketsRemaining": 2042337,
-      "ticketsRemainingFraction": 0.398,
-      "prizesRemainingValue": 6735945,
-      "buyAllCost": 10211685,
-      "buyAllProfit": -3475740,
+      "ticketsRemaining": 2026943,
+      "ticketsRemainingFraction": 0.39500009743739645,
+      "prizesRemainingValue": 6687430,
+      "buyAllCost": 10134715,
+      "buyAllProfit": -3447285,
       "richnessRatio": 0.97,
       "tiers": [
         {
@@ -4734,48 +4734,48 @@
           "prize": 1000,
           "originalCount": 56,
           "remaining": 31,
-          "richnessRatio": 1.39
+          "richnessRatio": 1.4
         },
         {
           "prize": 500,
           "originalCount": 474,
-          "remaining": 175,
-          "richnessRatio": 0.93
+          "remaining": 172,
+          "richnessRatio": 0.92
         },
         {
           "prize": 100,
           "originalCount": 20528,
-          "remaining": 7714,
+          "remaining": 7655,
           "richnessRatio": 0.94
         },
         {
           "prize": 50,
           "originalCount": 68420,
-          "remaining": 25846,
+          "remaining": 25650,
           "richnessRatio": 0.95
         },
         {
           "prize": 20,
           "originalCount": 136840,
-          "remaining": 52526,
+          "remaining": 52154,
           "richnessRatio": 0.96
         },
         {
           "prize": 15,
           "originalCount": 136840,
-          "remaining": 53128,
+          "remaining": 52748,
           "richnessRatio": 0.98
         },
         {
           "prize": 10,
           "originalCount": 376353,
-          "remaining": 148250,
+          "remaining": 147183,
           "richnessRatio": 0.99
         },
         {
           "prize": 5,
           "originalCount": 547274,
-          "remaining": 224761,
+          "remaining": 223260,
           "richnessRatio": 1.03
         }
       ]
@@ -4786,18 +4786,18 @@
       "ticketPrice": 10,
       "totalTicketsPrinted": 8137550,
       "totalPrizeValueAtLaunch": 56617670,
-      "ticketsRemaining": 5566084,
-      "ticketsRemainingFraction": 0.6839999754225781,
-      "prizesRemainingValue": 38873450,
-      "buyAllCost": 55660840,
-      "buyAllProfit": -16787390,
+      "ticketsRemaining": 5541672,
+      "ticketsRemainingFraction": 0.6810000552991994,
+      "prizesRemainingValue": 38723060,
+      "buyAllCost": 55416720,
+      "buyAllProfit": -16693660,
       "richnessRatio": 1,
       "tiers": [
         {
           "prize": 250000,
           "originalCount": 4,
           "remaining": 4,
-          "richnessRatio": 1.46
+          "richnessRatio": 1.47
         },
         {
           "prize": 50000,
@@ -4814,49 +4814,49 @@
         {
           "prize": 1000,
           "originalCount": 206,
-          "remaining": 144,
+          "remaining": 143,
           "richnessRatio": 1.02
         },
         {
           "prize": 500,
           "originalCount": 2849,
-          "remaining": 1889,
+          "remaining": 1878,
           "richnessRatio": 0.97
         },
         {
           "prize": 200,
           "originalCount": 27075,
-          "remaining": 18393,
+          "remaining": 18330,
           "richnessRatio": 0.99
         },
         {
           "prize": 100,
           "originalCount": 108596,
-          "remaining": 73762,
+          "remaining": 73460,
           "richnessRatio": 0.99
         },
         {
           "prize": 50,
           "originalCount": 162724,
-          "remaining": 110491,
+          "remaining": 110056,
           "richnessRatio": 0.99
         },
         {
           "prize": 30,
           "originalCount": 366233,
-          "remaining": 248944,
+          "remaining": 247939,
           "richnessRatio": 0.99
         },
         {
           "prize": 20,
           "originalCount": 488242,
-          "remaining": 333536,
+          "remaining": 332206,
           "richnessRatio": 1
         },
         {
           "prize": 10,
           "originalCount": 854454,
-          "remaining": 587656,
+          "remaining": 585397,
           "richnessRatio": 1.01
         }
       ]
@@ -4867,65 +4867,65 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 5088000,
       "totalPrizeValueAtLaunch": 17320890,
-      "ticketsRemaining": 2238720,
-      "ticketsRemainingFraction": 0.44,
-      "prizesRemainingValue": 7613140,
-      "buyAllCost": 11193600,
-      "buyAllProfit": -3580460,
+      "ticketsRemaining": 2208192,
+      "ticketsRemainingFraction": 0.434,
+      "prizesRemainingValue": 7509515,
+      "buyAllCost": 11040960,
+      "buyAllProfit": -3531445,
       "richnessRatio": 1,
       "tiers": [
         {
           "prize": 100000,
           "originalCount": 4,
           "remaining": 3,
-          "richnessRatio": 1.7
+          "richnessRatio": 1.73
         },
         {
           "prize": 1000,
           "originalCount": 41,
-          "remaining": 20,
-          "richnessRatio": 1.11
+          "remaining": 16,
+          "richnessRatio": 0.9
         },
         {
           "prize": 500,
           "originalCount": 591,
-          "remaining": 260,
+          "remaining": 256,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 14345,
-          "remaining": 6178,
+          "remaining": 6087,
           "richnessRatio": 0.98
         },
         {
           "prize": 50,
           "originalCount": 67840,
-          "remaining": 28566,
+          "remaining": 28167,
           "richnessRatio": 0.96
         },
         {
           "prize": 25,
           "originalCount": 135680,
-          "remaining": 57569,
+          "remaining": 56729,
           "richnessRatio": 0.96
         },
         {
           "prize": 15,
           "originalCount": 192234,
-          "remaining": 82761,
+          "remaining": 81658,
           "richnessRatio": 0.98
         },
         {
           "prize": 10,
           "originalCount": 293947,
-          "remaining": 128601,
-          "richnessRatio": 0.99
+          "remaining": 126944,
+          "richnessRatio": 1
         },
         {
           "prize": 5,
           "originalCount": 508582,
-          "remaining": 230078,
+          "remaining": 227186,
           "richnessRatio": 1.03
         }
       ]
@@ -4936,18 +4936,18 @@
       "ticketPrice": 2,
       "totalTicketsPrinted": 3998625,
       "totalPrizeValueAtLaunch": 5205921,
-      "ticketsRemaining": 2515135,
-      "ticketsRemainingFraction": 0.6289999687392541,
-      "prizesRemainingValue": 3244407,
-      "buyAllCost": 5030270,
-      "buyAllProfit": -1785863,
+      "ticketsRemaining": 2495142,
+      "ticketsRemainingFraction": 0.624,
+      "prizesRemainingValue": 3221908,
+      "buyAllCost": 4990284,
+      "buyAllProfit": -1768376,
       "richnessRatio": 0.99,
       "tiers": [
         {
           "prize": 30000,
           "originalCount": 8,
           "remaining": 6,
-          "richnessRatio": 1.19
+          "richnessRatio": 1.2
         },
         {
           "prize": 500,
@@ -4958,49 +4958,49 @@
         {
           "prize": 100,
           "originalCount": 2009,
-          "remaining": 1192,
+          "remaining": 1182,
           "richnessRatio": 0.94
         },
         {
           "prize": 50,
           "originalCount": 5019,
-          "remaining": 3030,
+          "remaining": 2992,
           "richnessRatio": 0.96
         },
         {
           "prize": 30,
           "originalCount": 7470,
-          "remaining": 4426,
+          "remaining": 4398,
           "richnessRatio": 0.94
         },
         {
           "prize": 20,
           "originalCount": 31989,
-          "remaining": 19316,
+          "remaining": 19202,
           "richnessRatio": 0.96
         },
         {
           "prize": 10,
           "originalCount": 71985,
-          "remaining": 43956,
+          "remaining": 43606,
           "richnessRatio": 0.97
         },
         {
           "prize": 5,
           "originalCount": 223971,
-          "remaining": 140399,
+          "remaining": 139326,
           "richnessRatio": 1
         },
         {
           "prize": 4,
           "originalCount": 231725,
-          "remaining": 145002,
-          "richnessRatio": 0.99
+          "remaining": 143983,
+          "richnessRatio": 1
         },
         {
           "prize": 2,
           "originalCount": 408043,
-          "remaining": 260022,
+          "remaining": 258253,
           "richnessRatio": 1.01
         }
       ]
@@ -5011,71 +5011,71 @@
       "ticketPrice": 1,
       "totalTicketsPrinted": 8894850,
       "totalPrizeValueAtLaunch": 5343190,
-      "ticketsRemaining": 5301331,
-      "ticketsRemainingFraction": 0.596000044969842,
-      "prizesRemainingValue": 3080117,
-      "buyAllCost": 5301331,
-      "buyAllProfit": -2221214,
+      "ticketsRemaining": 5203487,
+      "ticketsRemainingFraction": 0.5849999718938487,
+      "prizesRemainingValue": 3019862,
+      "buyAllCost": 5203487,
+      "buyAllProfit": -2183625,
       "richnessRatio": 0.97,
       "tiers": [
         {
           "prize": 500,
           "originalCount": 57,
-          "remaining": 28,
-          "richnessRatio": 0.82
+          "remaining": 25,
+          "richnessRatio": 0.75
         },
         {
           "prize": 100,
           "originalCount": 2246,
-          "remaining": 1197,
+          "remaining": 1164,
           "richnessRatio": 0.89
         },
         {
           "prize": 50,
           "originalCount": 756,
-          "remaining": 413,
-          "richnessRatio": 0.92
+          "remaining": 404,
+          "richnessRatio": 0.91
         },
         {
           "prize": 40,
           "originalCount": 2745,
-          "remaining": 1509,
+          "remaining": 1479,
           "richnessRatio": 0.92
         },
         {
           "prize": 20,
           "originalCount": 39577,
-          "remaining": 21747,
+          "remaining": 21279,
           "richnessRatio": 0.92
         },
         {
           "prize": 10,
           "originalCount": 69190,
-          "remaining": 38667,
+          "remaining": 37854,
           "richnessRatio": 0.94
         },
         {
           "prize": 5,
           "originalCount": 79100,
-          "remaining": 45245,
+          "remaining": 44413,
           "richnessRatio": 0.96
         },
         {
           "prize": 4,
           "originalCount": 247168,
-          "remaining": 143341,
+          "remaining": 140563,
           "richnessRatio": 0.97
         },
         {
           "prize": 2,
           "originalCount": 533342,
-          "remaining": 315747,
+          "remaining": 310343,
           "richnessRatio": 0.99
         },
         {
           "prize": 1,
           "originalCount": 1008194,
-          "remaining": 612714,
+          "remaining": 602479,
           "richnessRatio": 1.02
         }
       ]
@@ -5086,71 +5086,71 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 6203625,
       "totalPrizeValueAtLaunch": 21114085,
-      "ticketsRemaining": 3498845,
-      "ticketsRemainingFraction": 0.5640000805980374,
-      "prizesRemainingValue": 11661775,
-      "buyAllCost": 17494225,
-      "buyAllProfit": -5832450,
+      "ticketsRemaining": 3443012,
+      "ticketsRemainingFraction": 0.5550000201495093,
+      "prizesRemainingValue": 11469025,
+      "buyAllCost": 17215060,
+      "buyAllProfit": -5746035,
       "richnessRatio": 0.98,
       "tiers": [
         {
           "prize": 100000,
           "originalCount": 5,
           "remaining": 2,
-          "richnessRatio": 0.71
+          "richnessRatio": 0.72
         },
         {
           "prize": 1000,
           "originalCount": 56,
-          "remaining": 34,
-          "richnessRatio": 1.08
+          "remaining": 33,
+          "richnessRatio": 1.06
         },
         {
           "prize": 500,
           "originalCount": 878,
-          "remaining": 477,
+          "remaining": 470,
           "richnessRatio": 0.96
         },
         {
           "prize": 250,
           "originalCount": 1318,
-          "remaining": 708,
-          "richnessRatio": 0.95
+          "remaining": 691,
+          "richnessRatio": 0.94
         },
         {
           "prize": 100,
           "originalCount": 17023,
-          "remaining": 9376,
-          "richnessRatio": 0.98
+          "remaining": 9199,
+          "richnessRatio": 0.97
         },
         {
           "prize": 50,
           "originalCount": 68917,
-          "remaining": 37399,
+          "remaining": 36760,
           "richnessRatio": 0.96
         },
         {
           "prize": 25,
           "originalCount": 132322,
-          "remaining": 72885,
+          "remaining": 71625,
           "richnessRatio": 0.98
         },
         {
           "prize": 20,
           "originalCount": 132499,
-          "remaining": 73233,
+          "remaining": 71953,
           "richnessRatio": 0.98
         },
         {
           "prize": 10,
           "originalCount": 496255,
-          "remaining": 278249,
+          "remaining": 273763,
           "richnessRatio": 0.99
         },
         {
           "prize": 5,
           "originalCount": 744171,
-          "remaining": 427090,
+          "remaining": 420612,
           "richnessRatio": 1.02
         }
       ]
@@ -5161,71 +5161,71 @@
       "ticketPrice": 10,
       "totalTicketsPrinted": 5614100,
       "totalPrizeValueAtLaunch": 39335850,
-      "ticketsRemaining": 3413373,
-      "ticketsRemainingFraction": 0.608000035624588,
-      "prizesRemainingValue": 24031330,
-      "buyAllCost": 34133730,
-      "buyAllProfit": -10102400,
-      "richnessRatio": 1,
+      "ticketsRemaining": 3368460,
+      "ticketsRemainingFraction": 0.6,
+      "prizesRemainingValue": 23731580,
+      "buyAllCost": 33684600,
+      "buyAllProfit": -9953020,
+      "richnessRatio": 1.01,
       "tiers": [
         {
           "prize": 250000,
           "originalCount": 5,
           "remaining": 4,
-          "richnessRatio": 1.32
+          "richnessRatio": 1.33
         },
         {
           "prize": 5000,
           "originalCount": 31,
-          "remaining": 20,
-          "richnessRatio": 1.06
+          "remaining": 19,
+          "richnessRatio": 1.02
         },
         {
           "prize": 1000,
           "originalCount": 549,
-          "remaining": 336,
-          "richnessRatio": 1.01
+          "remaining": 326,
+          "richnessRatio": 0.99
         },
         {
           "prize": 500,
           "originalCount": 1908,
-          "remaining": 1140,
-          "richnessRatio": 0.98
+          "remaining": 1132,
+          "richnessRatio": 0.99
         },
         {
           "prize": 200,
           "originalCount": 13239,
-          "remaining": 8021,
+          "remaining": 7907,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 79543,
-          "remaining": 47752,
+          "remaining": 47134,
           "richnessRatio": 0.99
         },
         {
           "prize": 50,
           "originalCount": 112282,
-          "remaining": 67311,
+          "remaining": 66459,
           "richnessRatio": 0.99
         },
         {
           "prize": 25,
           "originalCount": 269544,
-          "remaining": 163162,
+          "remaining": 161078,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 381940,
-          "remaining": 231460,
+          "remaining": 228604,
           "richnessRatio": 1
         },
         {
           "prize": 10,
           "originalCount": 583425,
-          "remaining": 357213,
+          "remaining": 352780,
           "richnessRatio": 1.01
         }
       ]
@@ -5236,11 +5236,11 @@
       "ticketPrice": 20,
       "totalTicketsPrinted": 6118775,
       "totalPrizeValueAtLaunch": 91736840,
-      "ticketsRemaining": 5035752,
-      "ticketsRemainingFraction": 0.823000028600496,
-      "prizesRemainingValue": 76098600,
-      "buyAllCost": 100715040,
-      "buyAllProfit": -24616440,
+      "ticketsRemaining": 5017396,
+      "ticketsRemainingFraction": 0.8200000817157029,
+      "prizesRemainingValue": 75818040,
+      "buyAllCost": 100347920,
+      "buyAllProfit": -24529880,
       "richnessRatio": 1.01,
       "tiers": [
         {
@@ -5252,43 +5252,43 @@
         {
           "prize": 10000,
           "originalCount": 16,
-          "remaining": 12,
-          "richnessRatio": 0.91
+          "remaining": 11,
+          "richnessRatio": 0.84
         },
         {
           "prize": 1000,
           "originalCount": 207,
-          "remaining": 175,
+          "remaining": 174,
           "richnessRatio": 1.03
         },
         {
           "prize": 500,
           "originalCount": 5110,
-          "remaining": 4214,
+          "remaining": 4199,
           "richnessRatio": 1
         },
         {
           "prize": 200,
           "originalCount": 75318,
-          "remaining": 61916,
+          "remaining": 61656,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 367170,
-          "remaining": 300852,
+          "remaining": 299726,
           "richnessRatio": 1
         },
         {
           "prize": 40,
           "originalCount": 489415,
-          "remaining": 403155,
+          "remaining": 401708,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 672882,
-          "remaining": 555100,
+          "remaining": 553121,
           "richnessRatio": 1
         }
       ]
@@ -5299,71 +5299,71 @@
       "ticketPrice": 2,
       "totalTicketsPrinted": 9078875,
       "totalPrizeValueAtLaunch": 11812966,
-      "ticketsRemaining": 7608097,
-      "ticketsRemainingFraction": 0.8379999724635486,
-      "prizesRemainingValue": 9852990,
-      "buyAllCost": 15216194,
-      "buyAllProfit": -5363204,
+      "ticketsRemaining": 7562703,
+      "ticketsRemainingFraction": 0.8330000137682256,
+      "prizesRemainingValue": 9795207,
+      "buyAllCost": 15125406,
+      "buyAllProfit": -5330199,
       "richnessRatio": 1,
       "tiers": [
         {
           "prize": 30000,
           "originalCount": 5,
           "remaining": 5,
-          "richnessRatio": 1.19
+          "richnessRatio": 1.2
         },
         {
           "prize": 1000,
           "originalCount": 15,
           "remaining": 12,
-          "richnessRatio": 0.95
+          "richnessRatio": 0.96
         },
         {
           "prize": 300,
           "originalCount": 1679,
-          "remaining": 1390,
+          "remaining": 1386,
           "richnessRatio": 0.99
         },
         {
           "prize": 100,
           "originalCount": 3460,
-          "remaining": 2850,
+          "remaining": 2830,
           "richnessRatio": 0.98
         },
         {
           "prize": 60,
           "originalCount": 27446,
-          "remaining": 22647,
+          "remaining": 22488,
           "richnessRatio": 0.98
         },
         {
           "prize": 20,
           "originalCount": 90800,
-          "remaining": 75151,
+          "remaining": 74690,
           "richnessRatio": 0.99
         },
         {
           "prize": 15,
           "originalCount": 72655,
-          "remaining": 60209,
+          "remaining": 59865,
           "richnessRatio": 0.99
         },
         {
           "prize": 10,
           "originalCount": 145238,
-          "remaining": 120584,
+          "remaining": 119839,
           "richnessRatio": 0.99
         },
         {
           "prize": 5,
           "originalCount": 580979,
-          "remaining": 485347,
+          "remaining": 482496,
           "richnessRatio": 1
         },
         {
           "prize": 2,
           "originalCount": 944203,
-          "remaining": 795720,
+          "remaining": 791241,
           "richnessRatio": 1.01
         }
       ]
@@ -5374,59 +5374,59 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 5138100,
       "totalPrizeValueAtLaunch": 17472660,
-      "ticketsRemaining": 3791918,
-      "ticketsRemainingFraction": 0.7380000389248944,
-      "prizesRemainingValue": 12915365,
-      "buyAllCost": 18959590,
-      "buyAllProfit": -6044225,
+      "ticketsRemaining": 3761089,
+      "ticketsRemainingFraction": 0.7319999610751056,
+      "prizesRemainingValue": 12801755,
+      "buyAllCost": 18805445,
+      "buyAllProfit": -6003690,
       "richnessRatio": 1,
       "tiers": [
         {
           "prize": 100000,
           "originalCount": 4,
           "remaining": 4,
-          "richnessRatio": 1.36
+          "richnessRatio": 1.37
         },
         {
           "prize": 1000,
           "originalCount": 100,
-          "remaining": 80,
-          "richnessRatio": 1.08
+          "remaining": 75,
+          "richnessRatio": 1.02
         },
         {
           "prize": 500,
           "originalCount": 343,
-          "remaining": 247,
+          "remaining": 245,
           "richnessRatio": 0.98
         },
         {
           "prize": 100,
           "originalCount": 17294,
-          "remaining": 12522,
+          "remaining": 12415,
           "richnessRatio": 0.98
         },
         {
           "prize": 50,
           "originalCount": 68508,
-          "remaining": 49707,
+          "remaining": 49235,
           "richnessRatio": 0.98
         },
         {
           "prize": 20,
           "originalCount": 137016,
-          "remaining": 99993,
+          "remaining": 99097,
           "richnessRatio": 0.99
         },
         {
           "prize": 10,
           "originalCount": 616636,
-          "remaining": 453315,
+          "remaining": 449423,
           "richnessRatio": 1
         },
         {
           "prize": 5,
           "originalCount": 547936,
-          "remaining": 408261,
+          "remaining": 404967,
           "richnessRatio": 1.01
         }
       ]
@@ -5437,59 +5437,59 @@
       "ticketPrice": 5,
       "totalTicketsPrinted": 5021250,
       "totalPrizeValueAtLaunch": 17098915,
-      "ticketsRemaining": 4745081,
-      "ticketsRemainingFraction": 0.9449999502116007,
-      "prizesRemainingValue": 16141665,
-      "buyAllCost": 23725405,
-      "buyAllProfit": -7583740,
+      "ticketsRemaining": 4694869,
+      "ticketsRemainingFraction": 0.9350000497883993,
+      "prizesRemainingValue": 15965490,
+      "buyAllCost": 23474345,
+      "buyAllProfit": -7508855,
       "richnessRatio": 1,
       "tiers": [
         {
           "prize": 500,
           "originalCount": 5256,
-          "remaining": 4969,
+          "remaining": 4911,
           "richnessRatio": 1
         },
         {
           "prize": 100,
           "originalCount": 6684,
-          "remaining": 6291,
+          "remaining": 6219,
           "richnessRatio": 1
         },
         {
           "prize": 50,
           "originalCount": 35570,
-          "remaining": 33481,
+          "remaining": 33141,
           "richnessRatio": 1
         },
         {
           "prize": 25,
           "originalCount": 23014,
-          "remaining": 21750,
+          "remaining": 21523,
           "richnessRatio": 1
         },
         {
           "prize": 20,
           "originalCount": 107092,
-          "remaining": 100940,
+          "remaining": 99810,
           "richnessRatio": 1
         },
         {
           "prize": 15,
           "originalCount": 160708,
-          "remaining": 151677,
+          "remaining": 150039,
           "richnessRatio": 1
         },
         {
           "prize": 10,
           "originalCount": 442030,
-          "remaining": 417299,
+          "remaining": 412750,
           "richnessRatio": 1
         },
         {
           "prize": 5,
           "originalCount": 495181,
-          "remaining": 468664,
+          "remaining": 463736,
           "richnessRatio": 1
         }
       ]
